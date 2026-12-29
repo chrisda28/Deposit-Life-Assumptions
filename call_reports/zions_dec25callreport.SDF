@@ -1,0 +1,1894 @@
+Call Date;Bank RSSD Identifier;MDRM #;Value;Last Update;Short Definition;Call Schedule;Line Number
+20251231;276579;RCOA3792;9509716;20260130;Total capital (sum of items 26 and 46);RCRI;47
+20251231;276579;RCOA5310;724342;20260130;Adjusted allowances for credit losses (AACL) includable in tier 2 capital;RCRI;42
+20251231;276579;RCOA5311;1507161;20260130;Tier 2 capital (greater of item 44 minus item 45, or zero);RCRI;46
+20251231;276579;RCOA7204;8.9892%;20260130;Leverage ratio (item 26 divided by 30);RCRI;31
+20251231;276579;RCOA7205;13.7538%;20260130;Total capital ratio (item 47 divided by item 48);RCRI;51
+20251231;276579;RCOA7206;11.5740%;20260130;Tier 1 capital ratio (item 26 divided by item 48);RCRI;50
+20251231;276579;RCOA8274;8002555;20260130;Tier 1 capital (sum of items 19 and 25);RCRI;26
+20251231;276579;RCOAA223;69142316;20260130;Total risk-weighted assets (from Schedule RC-R, Part II, item 31);RCRI;48
+20251231;276579;RCOAA224;89023710;20260130;Total assets for the leverage ratio (item 27 minus items 28 and 29);RCRI;30
+20251231;276579;RCOAB530;-1941358;20260130;Accumulated other comprehensive income (AOCI);RCRI;3
+20251231;276579;RCOAB596;411256;20260130;LESS: Other deductions from (additions to) assets for leverage ratio purposes;RCRI;29
+20251231;276579;RCOAH311;5.5740%;20260130;Capital conservation buffer;RCRI;52a
+20251231;276579;RCOAJJ29;0;20260130;Does your institution have a CECL transition election in effect as of the quarter-end report date?  (enter "0" for No: enter "1" for Yes with a 3-year CECL transition election: enter "2" for Yes with a 5-year 2020 CECL transition election.);RCRI;2a
+20251231;276579;RCOAKW00;7351845;20260130;Retained earnings;RCRI;2
+20251231;276579;RCOAKW03;90553472;20260130;Average total consolidated assets;RCRI;27
+20251231;276579;RCOALB58;0;20260130;LESS: Investments in the capital of unconsolidated financial institutions, net of associated DTLs, that exceed 25 percent of item 12;RCRI;13
+20251231;276579;RCOALB59;0;20260130;LESS: MSAs, net of associated DTLs, that exceed 25 percent of item 12;RCRI;14
+20251231;276579;RCOALB60;0;20260130;LESS: DTAs arising from temporary differences that could not be realized through net operating loss carrybacks, net of related valuation allowances and net of DTLs, that exceed 25 percent of item 12;RCRI;15
+20251231;276579;RCOALE74;0;20260130;Does your institution have a community bank leverage ratio (CBLR) framework election in effect as of the quarter-end report date? (enter "1" for Yes: enter "0" for No);RCRI;31a
+20251231;276579;RCOAP742;1702899;20260130;Common stock plus related surplus, net of treasury stock and unearned employee stock ownership plan (ESOP) shares;RCRI;1
+20251231;276579;RCOAP793;11.4781%;20260130;Common equity tier 1 capital ratio (item 19 divided by item 48);RCRI;49
+20251231;276579;RCOAP838;1;20260130;AOCI opt-out election (enter "1" for Yes: enter "0" for No.);RCRI;3a
+20251231;276579;RCOAP839;0;20260130;Common equity tier 1 minority interest includable in common equity tier 1 capital;RCRI;4
+20251231;276579;RCOAP840;7113386;20260130;Common equity tier 1 capital before adjustments and deductions (sum of items 1 through 4);RCRI;5
+20251231;276579;RCOAP841;1059874;20260130;LESS: Goodwill net of associated deferred tax liabilities (DTLs);RCRI;6
+20251231;276579;RCOAP842;31264;20260130;LESS: Intangible assets (other than goodwill and mortgage servicing assets (MSAs)), net of associated DTLs;RCRI;7
+20251231;276579;RCOAP843;0;20260130;LESS: Deferred tax assets (DTAs) that arise from net operating loss and tax credit carryforwards, net of any related valuation allowances and net of DTLs;RCRI;8
+20251231;276579;RCOAP844;-716253;20260130;LESS:  Net unrealized gains (losses) on available-for-sale debt securities (if a gain, report as a positive value: if a loss, report as a negative value);RCRI;9a
+20251231;276579;RCOAP846;-23143;20260130;LESS: Accumulated net gains (losses) on cash flow hedges (if a gain, report as a positive value: if a loss, report as a negative value);RCRI;9c
+20251231;276579;RCOAP847;-1159;20260130;LESS: Amounts recorded in AOCI attributed to defined benefit postretirement plans resulting from the initial and subsequent application of the relevant GAAP standards that pertain to such plans (if a gain, report as a positive value: if a loss, report as a negative value);RCRI;9d
+20251231;276579;RCOAP848;-1200803;20260130;LESS: Net unrealized gains (losses) on held-to-maturity securities that are included in AOCI (if a gain, report as a positive value: if a loss, report as a negative value);RCRI;9e
+20251231;276579;RCOAP850;27368;20260130;LESS: All other deductions from (additions to) common equity tier 1 capital before threshold-based deductions;RCRI;10b
+20251231;276579;RCOAP852;7936238;20260130;Subtotal (item 5 minus items 6 through 10.b);RCRI;12
+20251231;276579;RCOAP857;0;20260130;LESS: Deductions applied to common equity tier 1 capital due to insufficient amounts of additional tier 1 capital and tier 2 capital to cover deductions;RCRI;17
+20251231;276579;RCOAP858;0;20260130;Total adjustments and deductions for common equity tier 1 capital (sum of items 13 through 17);RCRI;18
+20251231;276579;RCOAP859;7936238;20260130;Common equity tier 1 capital (item 12 minus item 18);RCRI;19
+20251231;276579;RCOAP860;66317;20260130;Additional tier 1 capital instruments plus related surplus;RCRI;20
+20251231;276579;RCOAP861;0;20260130;Non-qualifying capital instruments subject to phase out from additional tier 1 capital ;RCRI;21
+20251231;276579;RCOAP862;0;20260130;Tier 1 minority interest not included in common equity tier 1 capital;RCRI;22
+20251231;276579;RCOAP863;66317;20260130;Additional tier 1 capital before deductions (sum of items 20, 21, and 22);RCRI;23
+20251231;276579;RCOAP864;0;20260130;LESS: Additional tier 1 capital deductions;RCRI;24
+20251231;276579;RCOAP865;66317;20260130;Additional tier 1 capital (greater of item 23 minus item 24, or zero);RCRI;25
+20251231;276579;RCOAP866;782819;20260130;Tier 2 capital instruments plus related surplus;RCRI;39
+20251231;276579;RCOAP867;0;20260130;Non-qualifying capital instruments subject to phase-out from tier 2 capital;RCRI;40
+20251231;276579;RCOAP868;0;20260130;Total capital minority interest that is not included in tier 1 capital;RCRI;41
+20251231;276579;RCOAP870;1507161;20260130;Tier 2 capital before deductions (sum of items 39 through 42);RCRI;44
+20251231;276579;RCOAP872;0;20260130;LESS: Tier 2 capital deductions;RCRI;45
+20251231;276579;RCOAP875;1118506;20260130;LESS: Deductions from common equity tier 1 capital and additional tier 1 capital (sum of items 6, 7, 8, 10.b, 13 through 15, 17, and certain elements of item 24 - see instructions);RCRI;28
+20251231;276579;RCOAQ258;0;20260130;LESS: Unrealized net gain (loss) related to changes in the fair value of liabilities that are due to changes in own credit risk (if a gain, report as a positive value: if a loss, report as a negative value);RCRI;10a
+20251231;276579;RCON0010;2770724;20260130;Total;RCA;5
+20251231;276579;RCON0020;29508;20260130;Cash items in process of collection and unposted debits;RCA;1a
+20251231;276579;RCON0070;105670;20260130;Balances due from banks in foreign countries and foreign central banks;RCA;3
+20251231;276579;RCON0071;2087485;20260130;Interest-bearing balances;RC;1b
+20251231;276579;RCON0080;445463;20260130;Currency and coin;RCA;1b
+20251231;276579;RCON0081;683240;20260130;Noninterest-bearing balances and currency and coin;RC;1a
+20251231;276579;RCON0082;132397;20260130;Balances due from depository institutions in the U.S;RCA;2
+20251231;276579;RCON0090;2057686;20260130;Balances due from Federal Reserve Banks;RCA;4
+20251231;276579;RCON0211;0;20260130;U.S. Treasury securities;RCB;1
+20251231;276579;RCON0213;0;20260130;U.S. Treasury securities;RCB;1
+20251231;276579;RCON0352;4317889;20260130;Other savings deposits (excludes MMDAs);RCE;M2a2
+20251231;276579;RCON0416;17482783;20260130;Pledged securities;RCB;M1
+20251231;276579;RCON1226;20;20260130;Lease financing receivables;RCN;8
+20251231;276579;RCON1227;0;20260130;Lease financing receivables;RCN;8
+20251231;276579;RCON1228;2923;20260130;Lease financing receivables;RCN;8
+20251231;276579;RCON1248;0;20260130;Loans secured by real estate to non-U.S. addressees (domicile) (included in Schedule RC-N, item 1, above);RCN;M3a
+20251231;276579;RCON1249;0;20260130;Loans secured by real estate to non-U.S. addressees (domicile) (included in Schedule RC-N, item 1, above);RCN;M3a
+20251231;276579;RCON1250;0;20260130;Loans secured by real estate to non-U.S. addressees (domicile) (included in Schedule RC-N, item 1, above);RCN;M3a
+20251231;276579;RCON1254;0;20260130;Commercial and industrial loans to non-U.S. addressees (domicile) (included in Schedule RC-N, item 4, above);RCN;M3c
+20251231;276579;RCON1255;0;20260130;Commercial and industrial loans to non-U.S. addressees (domicile) (included in Schedule RC-N, item 4, above);RCN;M3c
+20251231;276579;RCON1256;0;20260130;Commercial and industrial loans to non-U.S. addressees (domicile) (included in Schedule RC-N, item 4, above);RCN;M3c
+20251231;276579;RCON1286;1499860;20260130;U.S. Treasury securities;RCB;1
+20251231;276579;RCON1287;1410646;20260130;U.S. Treasury securities;RCB;1
+20251231;276579;RCON1288;59172;20260130;Loans to depository institutions and acceptances of other banks;RCCI;2
+20251231;276579;RCON1403;315434;20260130;Total loans and leases (sum of items 1 through 8);RCN;9
+20251231;276579;RCON1406;95437;20260130;Total loans and leases (sum of items 1 through 8);RCN;9
+20251231;276579;RCON1407;4550;20260130;Total loans and leases (sum of items 1 through 8);RCN;9
+20251231;276579;RCON1420;237876;20260130;Secured by farmland (including farm residential and other improvements);RCCI;1b
+20251231;276579;RCON1460;3220955;20260130;Secured by multifamily (5 or more) residential properties;RCCI;1d
+20251231;276579;RCON1545;172807;20260130;Loans for purchasing or carrying securities, including margin loans;RCCI;9b1
+20251231;276579;RCON1583;253;20260130;Loans to finance agricultural production and other loans to farmers (included in Schedule RC-N, item 7, above);RCN;M4
+20251231;276579;RCON1590;203711;20260130;Loans to finance agricultural production and other loans to farmers;RCCI;3
+20251231;276579;RCON1594;238;20260130;Loans to finance agricultural production and other loans to farmers (included in Schedule RC-N, item 7, above);RCN;M4
+20251231;276579;RCON1597;0;20260130;Loans to finance agricultural production and other loans to farmers (included in Schedule RC-N, item 7, above);RCN;M4
+20251231;276579;RCON1606;47309;20260130;Commercial and industrial loans;RCN;4
+20251231;276579;RCON1607;1667;20260130;Commercial and industrial loans;RCN;4
+20251231;276579;RCON1608;58847;20260130;Commercial and industrial loans;RCN;4
+20251231;276579;RCON1737;0;20260130;Other domestic debt securities;RCB;6a
+20251231;276579;RCON1738;0;20260130;Other domestic debt securities;RCB;6a
+20251231;276579;RCON1739;25000;20260130;Other domestic debt securities;RCB;6a
+20251231;276579;RCON1741;24860;20260130;Other domestic debt securities;RCB;6a
+20251231;276579;RCON1742;0;20260130;Other foreign debt securities;RCB;6b
+20251231;276579;RCON1743;0;20260130;Other foreign debt securities;RCB;6b
+20251231;276579;RCON1744;0;20260130;Other foreign debt securities;RCB;6b
+20251231;276579;RCON1746;0;20260130;Other foreign debt securities;RCB;6b
+20251231;276579;RCON1752;337635;20260130;Equity investments without readily determinable fair values;RCF;4
+20251231;276579;RCON1754;8867476;20260130;Total (sum of items 1 through 7);RCB;8
+20251231;276579;RCON1763;14635360;20260130;To U.S. addressees (domicile);RCCI;4a
+20251231;276579;RCON1764;85;20260130;To non-U.S. addressees (domicile);RCCI;4b
+20251231;276579;RCON1766;14635445;20260130;Commercial and industrial loans;RCCI;4
+20251231;276579;RCON1771;8940430;20260130;Total (sum of items 1 through 7);RCB;8
+20251231;276579;RCON1772;10352973;20260130;Total (sum of items 1 through 7);RCB;8
+20251231;276579;RCON1773;9206593;20260130;Total (sum of items 1 through 7);RCB;8
+20251231;276579;RCON1778;0;20260130;Amortized cost of held-to-maturity securities sold or transferred to available-for-sale or trading securities during the calendar year-to-date (report the amortized cost at date of sale or transfer);RCB;M3
+20251231;276579;RCON1797;4003976;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCCI;1c1
+20251231;276579;RCON2107;4294356;20260130;Obligations (other than securities and leases) of states and political subdivisions in the U.S.;RCCI;8
+20251231;276579;RCON2122;61118055;20260130;Total loans and leases held for investment and held for sale (sum of items 1 through 10 minus item 11) (must equal Schedule RC, sum of items 4.a and 4.b);RCCI;12
+20251231;276579;RCON2123;0;20260130;LESS: Any unearned income on loans reflected in items 1-9 above;RCCI;11
+20251231;276579;RCON2130;165379;20260130;Investments in unconsolidated subsidiaries and associated companies;RC;8
+20251231;276579;RCON2143;1114816;20260130;Total (sum of items 2.a, 2.b, and 2.c) (must equal Schedule RC, item 10);RCM;2d
+20251231;276579;RCON2145;1261001;20260130;Premises and fixed assets (including right-of-use assets);RC;6
+20251231;276579;RCON2148;713922;20260130;Net deferred tax assets;RCF;2
+20251231;276579;RCON2150;4783;20260130;Total (sum of items 3.a through 3.e) (must equal Schedule RC, item 7);RCM;3f
+20251231;276579;RCON2160;3163725;20260130;Total (sum of items 1 through 6) (must equal Schedule RC, item 11);RCF;7
+20251231;276579;RCON2165;367259;20260130;Lease financing receivables (net of unearned income);RCCI;10
+20251231;276579;RCON2168;1195774;20260130;All other assets (itemize and describe amounts greater than $100,000 that exceed 25% of this item);RCF;6
+20251231;276579;RCON2170;88989689;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCON2200;75875678;20260130;In domestic offices (sum of totals of columns A and C from Schedule RC-E);RC;13a
+20251231;276579;RCON2202;4834;20260130;U.S. Government;RCE;2
+20251231;276579;RCON2203;3563123;20260130;States and political subdivisions in the U.S.;RCE;3
+20251231;276579;RCON2210;45551612;20260130;Total (sum of items 1 through 6) (sum of columns A and C must equal Schedule RC, item 13.a);RCE;7
+20251231;276579;RCON2213;0;20260130;Banks in foreign countries;RCE;5
+20251231;276579;RCON2215;45551612;20260130;Total (sum of items 1 through 6) (sum of columns A and C must equal Schedule RC, item 13.a);RCE;7
+20251231;276579;RCON2216;0;20260130;Foreign governments and official institutions (including foreign central banks);RCE;6
+20251231;276579;RCON2236;0;20260130;Banks in foreign countries;RCE;5
+20251231;276579;RCON2365;5588338;20260130;Total brokered deposits;RCE;M1b
+20251231;276579;RCON2377;495;20260130;Foreign governments and official institutions (including foreign central banks);RCE;6
+20251231;276579;RCON2385;30324066;20260130;Total (sum of items 1 through 6) (sum of columns A and C must equal Schedule RC, item 13.a);RCE;7
+20251231;276579;RCON2520;0;20260130;U.S. Government;RCE;2
+20251231;276579;RCON2530;924852;20260130;States and political subdivisions in the U.S.;RCE;3
+20251231;276579;RCON2651;2000000;20260130;Advances with a remaining maturity of one year or less (included in item 5.a.(1)(a) above);RCM;5a2
+20251231;276579;RCON2746;256829;20260130;Loans to finance commercial real estate, construction, and land development activities (not secured by real estate) included in Schedule RC-C, part I, items 4 and 9, column B;RCCI;M3
+20251231;276579;RCON2930;1336635;20260130;Total;RCG;5
+20251231;276579;RCON2938;748327;20260130;All other liabilities (itemize and describe amounts greater than $100,000 that exceed 25 percent of this item);RCG;4
+20251231;276579;RCON2948;81809986;20260130;Total liabilities (sum of items 13 through 20);RC;21
+20251231;276579;RCON3000;0;20260130;Noncontrolling (minority) interests in consolidated subsidiaries;RC;27b
+20251231;276579;RCON3049;0;20260130;Net deferred tax liabilities;RCG;2
+20251231;276579;RCON3123;678051;20260130;LESS: Allowance for credit losses on loans and leases;RCRII;6
+20251231;276579;RCON3128;0;20260130;LESS: Allocated transfer risk reserve;RCRII;30
+20251231;276579;RCON3163;1059874;20260130;Goodwill;RCM;2b
+20251231;276579;RCON3164;23678;20260130;Mortgage servicing assets;RCM;2a
+20251231;276579;RCON3190;2891686;20260130;Total (sum of items 5.a.(1)(a)-(d) and items 5.b.(1)(a)-(d)) (must equal Schedule RC, item 16);RCM;5c
+20251231;276579;RCON3200;969116;20260130;Subordinated notes and debentures;RC;19
+20251231;276579;RCON3210;7179703;20260130;Total bank equity capital (sum of items 23 through 26.c);RC;27a
+20251231;276579;RCON3230;148;20260130;Common stock;RC;24
+20251231;276579;RCON3300;88989689;20260130;Total liabilities and equity capital (sum of items 21 and 28);RC;29
+20251231;276579;RCON3353;636374;20260130;Federal funds purchased and securities sold under agreements to repurchase;RCK;12
+20251231;276579;RCON3355;3092552;20260130;Other borrowed money (includes mortgage indebtedness and obligations under capitalized leases);RCK;13
+20251231;276579;RCON3360;60728354;20260130;Total loans;RCK;6a
+20251231;276579;RCON3365;2026538;20260130;Federal funds sold and securities purchased under agreements to resell;RCK;5
+20251231;276579;RCON3368;90553472;20260130;Total assets;RCK;9
+20251231;276579;RCON3381;1856597;20260130;Interest-bearing balances due from depository institutions;RCK;1
+20251231;276579;RCON3386;193173;20260130;Loans to finance agricultural production and other loans to farmers ;RCK;M1
+20251231;276579;RCON3387;14516346;20260130;Commercial and industrial loans;RCK;6c
+20251231;276579;RCON3401;102400;20260130;Trading assets;RCK;7
+20251231;276579;RCON3411;26761;20260130;Commercial and similar letters of credit;RCL;4
+20251231;276579;RCON3430;0;20260130;All other off-balance sheet liabilities (exclude derivatives) (itemize and describe each component of this item over 25% of Schedule RC, item 27.a, "Total bank equity capital");RCL;9
+20251231;276579;RCON3432;0;20260130;Securities borrowed;RCL;6b
+20251231;276579;RCON3433;0;20260130;Securities lent (including customers' securities lent where the customer is indemnified against loss by the reporting bank);RCL;6a
+20251231;276579;RCON3434;0;20260130;Commitments to purchase when-issued securities;RCL;9b
+20251231;276579;RCON3435;0;20260130;Commitments to sell when-issued securities;RCL;10a
+20251231;276579;RCON3450;33023175;20260130;Swaps;RCL;12e
+20251231;276579;RCON3465;14920157;20260130;Loans secured by 1-4 family residential properties;RCK;6b1
+20251231;276579;RCON3466;23385161;20260130;All other loans secured by real estate;RCK;6b2
+20251231;276579;RCON3484;355846;20260130;Lease financing receivables (net of unearned income);RCK;8
+20251231;276579;RCON3485;19074543;20260130;Interest-bearing transaction accounts (interest-bearing demand deposits, NOW accounts, ATS accounts, and telephone and preauthorized transfer accounts);RCK;10
+20251231;276579;RCON3493;0;20260130;Secured by farmland;RCN;1b
+20251231;276579;RCON3494;0;20260130;Secured by farmland;RCN;1b
+20251231;276579;RCON3495;12385;20260130;Secured by farmland;RCN;1b
+20251231;276579;RCON3499;0;20260130;Secured by multifamily (5 or more) residential properties;RCN;1d
+20251231;276579;RCON3500;0;20260130;Secured by multifamily (5 or more) residential properties;RCN;1d
+20251231;276579;RCON3501;145;20260130;Secured by multifamily (5 or more) residential properties;RCN;1d
+20251231;276579;RCON3505;0;20260130;Debt securities and other assets (exclude other real estate owned and other repossessed assets);RCN;10
+20251231;276579;RCON3506;0;20260130;Debt securities and other assets (exclude other real estate owned and other repossessed assets);RCN;10
+20251231;276579;RCON3507;0;20260130;Debt securities and other assets (exclude other real estate owned and other repossessed assets);RCN;10
+20251231;276579;RCON3531;0;20260130;U.S. Treasury securities;RCD;1
+20251231;276579;RCON3532;0;20260130;U.S. Government agency obligations (exclude mortgage-backed securities);RCD;2
+20251231;276579;RCON3533;63944;20260130;Securities issued by states and political subdivisions in the U.S.;RCD;3
+20251231;276579;RCON3541;0;20260130;Other trading assets;RCD;9
+20251231;276579;RCON3543;0;20260130;Derivative assets;RCQ;5a
+20251231;276579;RCON3545;63944;20260130;Total trading assets (sum of items 1 through 11) (must equal Schedule RC, item 5);RCD;12
+20251231;276579;RCON3546;0;20260130;Liability for short positions ;RCD;13a
+20251231;276579;RCON3547;0;20260130;Derivative liabilities;RCQ;10a
+20251231;276579;RCON3548;0;20260130;Total trading liabilities (sum of items 13.a through 14) (must equal Schedule RC, item 15);RCD;15
+20251231;276579;RCON3552;199305;20260130;Amount of component;RCG;4f2
+20251231;276579;RCON3555;0;20260130;Amount of component;RCL;9d2
+20251231;276579;RCON3556;0;20260130;Amount of component;RCL;9e2
+20251231;276579;RCON3557;0;20260130;Amount of component;RCL;9f2
+20251231;276579;RCON3632;7351845;20260130;Retained earnings;RC;26a
+20251231;276579;RCON3645;61435;20260130;Interest accrued and unpaid on deposits;RCG;1a
+20251231;276579;RCON3646;480674;20260130;Other expenses accrued and unpaid (includes accrued income taxes payable);RCG;1b
+20251231;276579;RCON3656;396802;20260130;Direct and indirect investments in real estate ventures;RC;9
+20251231;276579;RCON3814;7516545;20260130;Revolving, open-end lines secured by 1-4 family residential properties, i.e., home equity lines;RCL;1a
+20251231;276579;RCON3815;2307157;20260130;Credit card lines (Sum of items 1.b.(1) and 1.b.(2) must equal item 1.b);RCL;1b
+20251231;276579;RCON3817;0;20260130;Securities underwriting;RCL;1d
+20251231;276579;RCON3819;643382;20260130;Financial standby letters of credit;RCL;2
+20251231;276579;RCON3820;15408;20260130;Amount of financial standby letters of credit conveyed to others;RCL;2a
+20251231;276579;RCON3821;287641;20260130;Performance standby letters of credit;RCL;3
+20251231;276579;RCON3822;9770;20260130;Amount of performance standby letters of credit conveyed to others;RCL;3a
+20251231;276579;RCON3826;0;20260130;Swaps;RCL;12e
+20251231;276579;RCON3838;66317;20260130;Perpetual preferred stock and related surplus;RC;23
+20251231;276579;RCON3839;1726363;20260130;Surplus (exclude all surplus related to preferred stock);RC;25
+20251231;276579;RCON4088;true;20260130;Do any of the bank's Internet Web sites have transactional capability, i.e., allow the bank's customers to execute transactions on their accounts through the Web site?;RCM;9
+20251231;276579;RCON5367;10862789;20260130;Secured by first liens;RCCI;1c2a
+20251231;276579;RCON5368;125424;20260130;Secured by junior liens;RCCI;1c2b
+20251231;276579;RCON5369;201443;20260130;Loans and leases held for sale;RC;4a
+20251231;276579;RCON5370;9544871;20260130;Adjustable rate closed-end loans secured by first liens on 1-4 family residential properties (included in Schedule RC-C, part I, item 1.c.(2)(a), column B);RCCI;M4
+20251231;276579;RCON5380;0;20260130;Loans to and acceptances of foreign banks (included in Schedule RC-N, item 2, above);RCN;M3b
+20251231;276579;RCON5381;0;20260130;Loans to and acceptances of foreign banks (included in Schedule RC-N, item 2, above);RCN;M3b
+20251231;276579;RCON5382;0;20260130;Loans to and acceptances of foreign banks (included in Schedule RC-N, item 2, above);RCN;M3b
+20251231;276579;RCON5398;16026;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCN;1c1
+20251231;276579;RCON5399;0;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCN;1c1
+20251231;276579;RCON5400;30415;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCN;1c1
+20251231;276579;RCON5459;15003;20260130;All other loans;RCN;7
+20251231;276579;RCON5460;18;20260130;All other loans;RCN;7
+20251231;276579;RCON5461;11996;20260130;All other loans;RCN;7
+20251231;276579;RCON5508;0;20260130;Construction, land development, and other land;RCM;3a
+20251231;276579;RCON5509;0;20260130;Farmland;RCM;3b
+20251231;276579;RCON5510;1426;20260130;1-4 family residential properties;RCM;3c
+20251231;276579;RCON5511;0;20260130;Multifamily (5 or more) residential properties;RCM;3d
+20251231;276579;RCON5512;3357;20260130;Nonfarm nonresidential properties;RCM;3e
+20251231;276579;RCON5564;127;20260130;With original amounts of $100,000 or less;RCCII;3a
+20251231;276579;RCON5565;5545;20260130;With original amounts of $100,000 or less;RCCII;3a
+20251231;276579;RCON5566;965;20260130;With original amounts of more than $100,000 through $250,000;RCCII;3b
+20251231;276579;RCON5567;111905;20260130;With original amounts of more than $100,000 through $250,000;RCCII;3b
+20251231;276579;RCON5568;4403;20260130;With original amounts of more than $250,000 through $1,000,000;RCCII;3c
+20251231;276579;RCON5569;1772411;20260130;With original amounts of more than $250,000 through $1,000,000;RCCII;3c
+20251231;276579;RCON5570;31268;20260130;With original amounts of $100,000 or less;RCCII;4a
+20251231;276579;RCON5571;268655;20260130;With original amounts of $100,000 or less;RCCII;4a
+20251231;276579;RCON5572;3627;20260130;With original amounts of more than $100,000 through $250,000;RCCII;4b
+20251231;276579;RCON5573;300859;20260130;With original amounts of more than $100,000 through $250,000;RCCII;4b
+20251231;276579;RCON5574;3461;20260130;With original amounts of more than $250,000 through $1,000,000;RCCII;4c
+20251231;276579;RCON5575;876142;20260130;With original amounts of more than $250,000 through $1,000,000;RCCII;4c
+20251231;276579;RCON5578;41;20260130;With original amounts of $100,000 or less;RCCII;7a
+20251231;276579;RCON5579;1608;20260130;With original amounts of $100,000 or less;RCCII;7a
+20251231;276579;RCON5580;102;20260130;With original amounts of more than $100,000 through $250,000;RCCII;7b
+20251231;276579;RCON5581;8491;20260130;With original amounts of more than $100,000 through $250,000;RCCII;7b
+20251231;276579;RCON5582;113;20260130;With original amounts of more than $250,000 through $500,000;RCCII;7c
+20251231;276579;RCON5583;20572;20260130;With original amounts of more than $250,000 through $500,000;RCCII;7c
+20251231;276579;RCON5584;1106;20260130;With original amounts of $100,000 or less;RCCII;8a
+20251231;276579;RCON5585;11541;20260130;With original amounts of $100,000 or less;RCCII;8a
+20251231;276579;RCON5586;123;20260130;With original amounts of more than $100,000 through $250,000;RCCII;8b
+20251231;276579;RCON5587;11268;20260130;With original amounts of more than $100,000 through $250,000;RCCII;8b
+20251231;276579;RCON5588;67;20260130;With original amounts of more than $250,000 through $500,000;RCCII;8c
+20251231;276579;RCON5589;12411;20260130;With original amounts of more than $250,000 through $500,000;RCCII;8c
+20251231;276579;RCON5590;2326018;20260130;Preferred deposits (uninsured deposits of states and political subdivisions in the U.S. reported in item 3 above which are secured or collateralized as required under state law) (to be completed for the December report only);RCE;M1e
+20251231;276579;RCON5591;0;20260130;All other off-balance sheet assets (exclude derivatives) (itemize and describe each component of this item over 25% of Schedule RC, item 27.a, "Total bank equity capital");RCL;10
+20251231;276579;RCON5592;0;20260130;Amount of component;RCL;10b2
+20251231;276579;RCON5593;0;20260130;Amount of component;RCL;10c2
+20251231;276579;RCON5594;0;20260130;Amount of component;RCL;10d2
+20251231;276579;RCON5595;0;20260130;Amount of component;RCL;10e2
+20251231;276579;RCON5597;35507812;20260130;Estimated amount of uninsured deposits, including related interest accrued and unpaid (see instructions);RCO;M2
+20251231;276579;RCON6164;5258;20260130;Aggregate amount of all extensions of credit to all executive officers, directors, principal shareholders, and their related interests;RCM;1a
+20251231;276579;RCON6165;4;20260130;Number of executive officers, directors, and principal shareholders to whom the amount of all extensions of credit by the reporting bank (including extensions of credit to related interests) equals or exceeds the lesser of $500,000 or 5 percent of total capital as defined for this purpose in agency regulations;RCM;1b
+20251231;276579;RCON6550;524678;20260130;Not secured by real estate;RCL;1c2
+20251231;276579;RCON6558;0;20260130;Loans to finance commercial real estate, construction, and land development activities (not secured by real estate) included in Schedule RC-N, items 4 and 7, above;RCN;M2
+20251231;276579;RCON6559;0;20260130;Loans to finance commercial real estate, construction, and land development activities (not secured by real estate) included in Schedule RC-N, items 4 and 7, above;RCN;M2
+20251231;276579;RCON6560;0;20260130;Loans to finance commercial real estate, construction, and land development activities (not secured by real estate) included in Schedule RC-N, items 4 and 7, above;RCN;M2
+20251231;276579;RCON6631;25822996;20260130;Noninterest-bearing;RC;13a1
+20251231;276579;RCON6636;50052682;20260130;Interest-bearing;RC;13a2
+20251231;276579;RCON6648;1432205;20260130;Total time deposits of less than $100,000;RCE;M2b
+20251231;276579;RCON6810;16099503;20260130;Money market deposit accounts (MMDAs);RCE;M2a1
+20251231;276579;RCON6835;392142;20260130;Total Individual Retirement Accounts (IRAs) and Keogh Plan accounts;RCE;M1a
+20251231;276579;RCON6860;false;20260130;Indicate in the appropriate box at the right whether all or substantially all of the dollar volume of your bank's "Loans secured by farmland (including farm residential and other improvements)" reported in Schedule RC-C, part I, item 1.b, and all or substantially all of the dollar volume of your bank's "Loans to finance agricultural production and other loans to farmers" reported in Schedule RC-C, part I, item 3, have original amounts of $100,000 or less;RCCII;5
+20251231;276579;RCON6979;false;20260130;Comments?;NARR;1
+20251231;276579;RCON6999;false;20260130;Indicate in the appropriate box at the right whether all or substantially all of the dollar volume of your bank's "Loans secured by nonfarm nonresidential properties" reported in Schedule RC-C, part I, items 1.e.(1) and 1.e.(2), and all or substantially all of the dollar volume of your bank's "Commercial and industrial loans" reported in Schedule RC-C, part I, item 4, have original amounts of $100,000 or less;RCCII;1
+20251231;276579;RCON8496;263603;20260130;Securities issued by states and political subdivisions in the U.S.;RCB;3
+20251231;276579;RCON8497;254384;20260130;Securities issued by states and political subdivisions in the U.S.;RCB;3
+20251231;276579;RCON8498;948002;20260130;Securities issued by states and political subdivisions in the U.S.;RCB;3
+20251231;276579;RCON8499;904487;20260130;Securities issued by states and political subdivisions in the U.S.;RCB;3
+20251231;276579;RCON8693;4025000;20260130;Futures contracts;RCL;12a
+20251231;276579;RCON8694;0;20260130;Futures contracts;RCL;12a
+20251231;276579;RCON8695;0;20260130;Futures contracts;RCL;12a
+20251231;276579;RCON8696;0;20260130;Futures contracts;RCL;12a
+20251231;276579;RCON8697;204325;20260130;Forward contracts;RCL;12b
+20251231;276579;RCON8698;250085;20260130;Forward contracts;RCL;12b
+20251231;276579;RCON8699;0;20260130;Forward contracts;RCL;12b
+20251231;276579;RCON8700;0;20260130;Forward contracts;RCL;12b
+20251231;276579;RCON8701;0;20260130;Written options;RCL;12c1
+20251231;276579;RCON8702;0;20260130;Written options;RCL;12c1
+20251231;276579;RCON8703;0;20260130;Written options;RCL;12c1
+20251231;276579;RCON8704;0;20260130;Written options;RCL;12c1
+20251231;276579;RCON8705;0;20260130;Purchased options;RCL;12c2
+20251231;276579;RCON8706;0;20260130;Purchased options;RCL;12c2
+20251231;276579;RCON8707;0;20260130;Purchased options;RCL;12c2
+20251231;276579;RCON8708;0;20260130;Purchased options;RCL;12c2
+20251231;276579;RCON8709;699590;20260130;Written options;RCL;12d1
+20251231;276579;RCON8710;2761;20260130;Written options;RCL;12d1
+20251231;276579;RCON8711;0;20260130;Written options;RCL;12d1
+20251231;276579;RCON8712;296374;20260130;Written options;RCL;12d1
+20251231;276579;RCON8713;787969;20260130;Purchased options;RCL;12d2
+20251231;276579;RCON8714;2761;20260130;Purchased options;RCL;12d2
+20251231;276579;RCON8715;0;20260130;Purchased options;RCL;12d2
+20251231;276579;RCON8716;296374;20260130;Purchased options;RCL;12d2
+20251231;276579;RCON8719;0;20260130;Swaps;RCL;12e
+20251231;276579;RCON8720;591753;20260130;Swaps;RCL;12e
+20251231;276579;RCON8723;0;20260130;Total gross notional amount of derivative contracts held for trading;RCL;13
+20251231;276579;RCON8724;0;20260130;Total gross notional amount of derivative contracts held for trading;RCL;13
+20251231;276579;RCON8725;38740058;20260130;Total gross notional amount of derivative contracts held for purposes other than trading;RCL;14
+20251231;276579;RCON8726;255608;20260130;Total gross notional amount of derivative contracts held for purposes other than trading;RCL;14
+20251231;276579;RCON8727;0;20260130;Total gross notional amount of derivative contracts held for purposes other than trading;RCL;14
+20251231;276579;RCON8728;1184501;20260130;Total gross notional amount of derivative contracts held for purposes other than trading;RCL;14
+20251231;276579;RCON8733;0;20260130;Gross positive fair value;RCL;15a1
+20251231;276579;RCON8734;0;20260130;Gross positive fair value;RCL;15a1
+20251231;276579;RCON8735;0;20260130;Gross positive fair value;RCL;15a1
+20251231;276579;RCON8736;0;20260130;Gross positive fair value;RCL;15a1
+20251231;276579;RCON8737;0;20260130;Gross negative fair value;RCL;15a2
+20251231;276579;RCON8738;0;20260130;Gross negative fair value;RCL;15a2
+20251231;276579;RCON8739;0;20260130;Gross negative fair value;RCL;15a2
+20251231;276579;RCON8740;0;20260130;Gross negative fair value;RCL;15a2
+20251231;276579;RCON8741;339059;20260130;Gross positive fair value;RCL;15b1
+20251231;276579;RCON8742;2660;20260130;Gross positive fair value;RCL;15b1
+20251231;276579;RCON8743;0;20260130;Gross positive fair value;RCL;15b1
+20251231;276579;RCON8744;17750;20260130;Gross positive fair value;RCL;15b1
+20251231;276579;RCON8745;241844;20260130;Gross negative fair value;RCL;15b2
+20251231;276579;RCON8746;1074;20260130;Gross negative fair value;RCL;15b2
+20251231;276579;RCON8747;0;20260130;Gross negative fair value;RCL;15b2
+20251231;276579;RCON8748;17219;20260130;Gross negative fair value;RCL;15b2
+20251231;276579;RCON8782;0;20260130;Amortized cost;RCB;M4a
+20251231;276579;RCON8783;0;20260130;Fair value;RCB;M4b
+20251231;276579;RCON9224;8WH0EE09O9V05QJZ3V89;20260130;Legal Entity Identifier (LEI) (Report only if your institution already has an LEI.);ENT;7
+20251231;276579;RCON9999;20251231;20260130;Reporting date;ENT;1
+20251231;276579;RCONA126;0;20260130;Total gross notional amount of derivative contracts held for trading;RCL;13
+20251231;276579;RCONA127;0;20260130;Total gross notional amount of derivative contracts held for trading;RCL;13
+20251231;276579;RCONA130;-23612;20260130;Other equity capital components;RC;26c
+20251231;276579;RCONA222;0;20260130;LESS: Excess AACL;RCRII;29
+20251231;276579;RCONA247;8844491;20260130;Loans and leases (reported in Schedule RC-C, part I, items 1 through 10, column B, above) with a REMAINING MATURITY of one year or less (excluding those in nonaccrual status);RCCI;M2c
+20251231;276579;RCONA248;232093;20260130;Debt securities with a REMAINING MATURITY of one year or less (included in Memorandum items 2.a through 2.c above);RCB;M2d
+20251231;276579;RCONA345;true;20260130;Does the institution have fiduciary powers?  (If "NO," do not complete Schedule RC-T.);RCT;1
+20251231;276579;RCONA346;true;20260130;Does the institution exercise the fiduciary powers it has been granted?;RCT;2
+20251231;276579;RCONA545;0;20260130;FDIC Certificate Number;RCO;M3b
+20251231;276579;RCONA549;381190;20260130;Three months or less;RCB;M2a1
+20251231;276579;RCONA550;259732;20260130;Over three months through 12 months;RCB;M2a2
+20251231;276579;RCONA551;377241;20260130;Over one year through three years;RCB;M2a3
+20251231;276579;RCONA552;493308;20260130;Over three years through five years;RCB;M2a4
+20251231;276579;RCONA553;2157469;20260130;Over five years through 15 years;RCB;M2a5
+20251231;276579;RCONA554;377366;20260130;Over 15 years;RCB;M2a6
+20251231;276579;RCONA555;48745;20260130;Three months or less;RCB;M2b1
+20251231;276579;RCONA556;117259;20260130;Over three months through 12 months;RCB;M2b2
+20251231;276579;RCONA557;13822;20260130;Over one year through three years;RCB;M2b3
+20251231;276579;RCONA558;30200;20260130;Over three years through five years;RCB;M2b4
+20251231;276579;RCONA559;2330698;20260130;Over five years through 15 years;RCB;M2b5
+20251231;276579;RCONA560;5917421;20260130;Over 15 years;RCB;M2b6
+20251231;276579;RCONA561;274800;20260130;Three years or less;RCB;M2c1
+20251231;276579;RCONA562;5294818;20260130;Over three years;RCB;M2c2
+20251231;276579;RCONA564;193564;20260130;Three months or less;RCCI;M2a1
+20251231;276579;RCONA565;588257;20260130;Over three months through 12 months;RCCI;M2a2
+20251231;276579;RCONA566;845169;20260130;Over one year through three years;RCCI;M2a3
+20251231;276579;RCONA567;1371887;20260130;Over three years through five years;RCCI;M2a4
+20251231;276579;RCONA568;5071798;20260130;Over five years through 15 years;RCCI;M2a5
+20251231;276579;RCONA569;2706246;20260130;Over 15 years;RCCI;M2a6
+20251231;276579;RCONA570;33040111;20260130;Three months or less;RCCI;M2b1
+20251231;276579;RCONA571;1187624;20260130;Over three months through 12 months;RCCI;M2b2
+20251231;276579;RCONA572;3546193;20260130;Over one year through three years;RCCI;M2b3
+20251231;276579;RCONA573;3589778;20260130;Over three years through five years;RCCI;M2b4
+20251231;276579;RCONA574;7288828;20260130;Over five years through 15 years;RCCI;M2b5
+20251231;276579;RCONA575;1373166;20260130;Over 15 years;RCCI;M2b6
+20251231;276579;RCONA589;0;20260130;Interest rate swaps where the bank has agreed to pay a fixed rate;RCL;14a
+20251231;276579;RCONA590;24152;20260130;Estimated fair value of mortgage servicing assets;RCM;2a1
+20251231;276579;RCONA591;2271082;20260130;Other financial assets (includes home equity lines);RCS;M2c
+20251231;276579;RCONB528;60916612;20260130;Loans and leases held for investment;RC;4b
+20251231;276579;RCONB529;60238561;20260130;Loans and leases held for investment, net of allowance (item 4.b minus 4.c);RC;4d
+20251231;276579;RCONB530;-1941358;20260130;Accumulated other comprehensive income;RC;26b
+20251231;276579;RCONB531;0;20260130;To commercial banks in the U.S.;RCCI;2a
+20251231;276579;RCONB534;0;20260130;To other depository institutions in the U.S.;RCCI;2b
+20251231;276579;RCONB535;59172;20260130;To banks in foreign countries;RCCI;2c
+20251231;276579;RCONB538;147131;20260130;Credit cards;RCCI;6a
+20251231;276579;RCONB539;368136;20260130;Other revolving credit plans;RCCI;6b
+20251231;276579;RCONB549;41389812;20260130;Individuals, partnerships, and corporations (include all certified and official checks);RCE;1
+20251231;276579;RCONB550;29370935;20260130;Individuals, partnerships, and corporations (include all certified and official checks);RCE;1
+20251231;276579;RCONB551;593843;20260130;Commercial banks and other depository institutions in the U.S.;RCE;4
+20251231;276579;RCONB552;27784;20260130;Commercial banks and other depository institutions in the U.S.;RCE;4
+20251231;276579;RCONB556;343159;20260130;Accrued interest receivable;RCF;1
+20251231;276579;RCONB557;46199;20260130;Allowance for credit losses on off-balance sheet credit exposures;RCG;3
+20251231;276579;RCONB558;2261497;20260130;U.S. Treasury securities and U.S. Government agency obligations (excluding mortgage-backed securities);RCK;2
+20251231;276579;RCONB559;15384932;20260130;Mortgage-backed securities;RCK;3
+20251231;276579;RCONB560;1704104;20260130;All other debt securities and equity securities with readily determinable fair values not held for trading;RCK;4
+20251231;276579;RCONB561;152271;20260130;Credit cards;RCK;6d1
+20251231;276579;RCONB562;465862;20260130;Other (includes revolving credit plans other than credit cards, automobile loans, and other consumer loans);RCK;6d2
+20251231;276579;RCONB563;20429151;20260130;Savings deposits (includes MMDAs);RCK;11a
+20251231;276579;RCONB569;true;20260130;Does the reporting bank sell private label or third party mutual funds and annuities?;RCM;6
+20251231;276579;RCONB570;0;20260130;Assets under the reporting bank's management in proprietary mutual funds and annuities;RCM;7
+20251231;276579;RCONB571;137820;20260130;Other borrowings with a remaining maturity of one year or less (included in item 5.b.(1)(a) above);RCM;5b2
+20251231;276579;RCONB575;1477;20260130;Credit cards;RCN;5a
+20251231;276579;RCONB576;1245;20260130;Credit cards;RCN;5a
+20251231;276579;RCONB577;413;20260130;Credit cards;RCN;5a
+20251231;276579;RCONB704;69142316;20260130;Risk-weighted assets before deductions for excess AACL and allocated risk transfer risk reserve;RCRII;28
+20251231;276579;RCONB705;0;20260130;Outstanding principal balance of assets sold and securitized by the reporting bank with servicing retained or with recourse or other seller-provided credit enhancements;RCS;1
+20251231;276579;RCONB711;0;20260130;Outstanding principal balance of assets sold and securitized by the reporting bank with servicing retained or with recourse or other seller-provided credit enhancements;RCS;1
+20251231;276579;RCONB733;0;20260130;30-89 days past due;RCS;4a
+20251231;276579;RCONB739;0;20260130;30-89 days past due;RCS;4a
+20251231;276579;RCONB740;0;20260130;90 days or more past due;RCS;4b
+20251231;276579;RCONB746;0;20260130;90 days or more past due;RCS;4b
+20251231;276579;RCONB776;0;20260130;Maximum amount of credit exposure arising from credit enhancements provided by the reporting bank to other institutions' securitization structures in the form of standby letters of credit, purchased subordinated securities, and other enhancements;RCS;9
+20251231;276579;RCONB782;0;20260130;Maximum amount of credit exposure arising from credit enhancements provided by the reporting bank to other institutions' securitization structures in the form of standby letters of credit, purchased subordinated securities, and other enhancements;RCS;9
+20251231;276579;RCONB783;0;20260130;Reporting bank's unused commitments to provide liquidity to other institutions' securitization structures;RCS;10
+20251231;276579;RCONB789;0;20260130;Reporting bank's unused commitments to provide liquidity to other institutions' securitization structures;RCS;10
+20251231;276579;RCONB790;271827;20260130;Assets sold with recourse or other seller-provided credit enhancements and not securitized by the reporting bank;RCS;11
+20251231;276579;RCONB796;70602;20260130;Assets sold with recourse or other seller-provided credit enhancements and not securitized by the reporting bank;RCS;11
+20251231;276579;RCONB797;271827;20260130;Maximum amount of credit exposure arising from recourse or other seller-provided credit enhancements provided to assets reported in item 11;RCS;12
+20251231;276579;RCONB803;91037;20260130;Maximum amount of credit exposure arising from recourse or other seller-provided credit enhancements provided to assets reported in item 11;RCS;12
+20251231;276579;RCONB804;0;20260130;Closed-end 1-4 family residential mortgages serviced with recourse or other servicer-provided credit enhancements;RCS;M2a
+20251231;276579;RCONB805;519859;20260130;Closed-end 1-4 family residential mortgages serviced with no recourse or other servicer-provided credit enhancements;RCS;M2b
+20251231;276579;RCONB806;0;20260130;Conduits sponsored by the bank, a bank affiliate, or the bank's holding company;RCS;M3a1
+20251231;276579;RCONB807;0;20260130;Conduits sponsored by other unrelated institutions;RCS;M3a2
+20251231;276579;RCONB808;0;20260130;Conduits sponsored by the bank, a bank affiliate, or the bank's holding company;RCS;M3b1
+20251231;276579;RCONB809;0;20260130;Conduits sponsored by other unrelated institutions;RCS;M3b2
+20251231;276579;RCONB834;0;20260130;Loans to depository institutions and acceptances of other banks;RCN;2
+20251231;276579;RCONB835;0;20260130;Loans to depository institutions and acceptances of other banks;RCN;2
+20251231;276579;RCONB836;0;20260130;Loans to depository institutions and acceptances of other banks;RCN;2
+20251231;276579;RCONB837;33709;20260130;Loans secured by real estate to non-U.S. addressees (domicile) (included in Schedule RC-C, Part I, items 1.a through 1.e, column B);RCCI;M5
+20251231;276579;RCONB838;0;20260130;Credit card receivables;RCB;M5a
+20251231;276579;RCONB839;0;20260130;Credit card receivables;RCB;M5a
+20251231;276579;RCONB840;0;20260130;Credit card receivables;RCB;M5a
+20251231;276579;RCONB841;0;20260130;Credit card receivables;RCB;M5a
+20251231;276579;RCONB842;0;20260130;Home equity lines;RCB;M5b
+20251231;276579;RCONB843;0;20260130;Home equity lines;RCB;M5b
+20251231;276579;RCONB844;0;20260130;Home equity lines;RCB;M5b
+20251231;276579;RCONB845;0;20260130;Home equity lines;RCB;M5b
+20251231;276579;RCONB846;0;20260130;Automobile loans;RCB;M5c
+20251231;276579;RCONB847;0;20260130;Automobile loans;RCB;M5c
+20251231;276579;RCONB848;0;20260130;Automobile loans;RCB;M5c
+20251231;276579;RCONB849;0;20260130;Automobile loans;RCB;M5c
+20251231;276579;RCONB850;0;20260130;Other consumer loans;RCB;M5d
+20251231;276579;RCONB851;0;20260130;Other consumer loans;RCB;M5d
+20251231;276579;RCONB852;0;20260130;Other consumer loans;RCB;M5d
+20251231;276579;RCONB853;0;20260130;Other consumer loans;RCB;M5d
+20251231;276579;RCONB854;0;20260130;Commercial and industrial loans;RCB;M5e
+20251231;276579;RCONB855;0;20260130;Commercial and industrial loans;RCB;M5e
+20251231;276579;RCONB856;0;20260130;Commercial and industrial loans;RCB;M5e
+20251231;276579;RCONB857;0;20260130;Commercial and industrial loans;RCB;M5e
+20251231;276579;RCONB858;0;20260130;Other;RCB;M5f
+20251231;276579;RCONB859;0;20260130;Other;RCB;M5f
+20251231;276579;RCONB860;16;20260130;Other;RCB;M5f
+20251231;276579;RCONB861;16;20260130;Other;RCB;M5f
+20251231;276579;RCONB867;true;20260130;Does the institution have any fiduciary or related activity (in the form of assets or accounts) to report in this schedule?  (If "NO," do not complete the rest of Schedule RC-T.);RCT;3
+20251231;276579;RCONB868;630837;20260130;Personal trust and agency accounts;RCT;4
+20251231;276579;RCONB869;12674;20260130;Personal trust and agency accounts;RCT;4
+20251231;276579;RCONB870;320;20260130;Personal trust and agency accounts;RCT;4
+20251231;276579;RCONB871;2;20260130;Personal trust and agency accounts;RCT;4
+20251231;276579;RCONB872;0;20260130;Employee benefit - defined contribution;RCT;5a
+20251231;276579;RCONB873;0;20260130;Employee benefit - defined contribution;RCT;5a
+20251231;276579;RCONB874;0;20260130;Employee benefit - defined contribution;RCT;5a
+20251231;276579;RCONB875;0;20260130;Employee benefit - defined contribution;RCT;5a
+20251231;276579;RCONB876;0;20260130;Employee benefit - defined benefit;RCT;5b
+20251231;276579;RCONB877;0;20260130;Employee benefit - defined benefit;RCT;5b
+20251231;276579;RCONB878;0;20260130;Employee benefit - defined benefit;RCT;5b
+20251231;276579;RCONB879;0;20260130;Employee benefit - defined benefit;RCT;5b
+20251231;276579;RCONB880;178234;20260130;Other employee benefit and retirement-related accounts;RCT;5c
+20251231;276579;RCONB881;1507;20260130;Other employee benefit and retirement-related accounts;RCT;5c
+20251231;276579;RCONB882;235;20260130;Other employee benefit and retirement-related accounts;RCT;5c
+20251231;276579;RCONB883;3;20260130;Other employee benefit and retirement-related accounts;RCT;5c
+20251231;276579;RCONB884;0;20260130;Corporate trust and agency accounts;RCT;6
+20251231;276579;RCONB885;36391611;20260130;Corporate trust and agency accounts;RCT;6
+20251231;276579;RCONB886;5825222;20260130;Investment management and investment advisory agency accounts;RCT;7
+20251231;276579;RCONB888;1147;20260130;Investment management and investment advisory agency accounts;RCT;7
+20251231;276579;RCONB890;0;20260130;Other fiduciary accounts;RCT;9
+20251231;276579;RCONB891;0;20260130;Other fiduciary accounts;RCT;9
+20251231;276579;RCONB892;0;20260130;Other fiduciary accounts;RCT;9
+20251231;276579;RCONB893;0;20260130;Other fiduciary accounts;RCT;9
+20251231;276579;RCONB894;7949956;20260130;Total fiduciary accounts (sum of items 4 through 9);RCT;10
+20251231;276579;RCONB895;36405792;20260130;Total fiduciary accounts (sum of items 4 through 9);RCT;10
+20251231;276579;RCONB896;1820;20260130;Total fiduciary accounts (sum of items 4 through 9);RCT;10
+20251231;276579;RCONB897;19954;20260130;Total fiduciary accounts (sum of items 4 through 9);RCT;10
+20251231;276579;RCONB898;14689670;20260130;Custody and safekeeping accounts;RCT;11
+20251231;276579;RCONB899;840;20260130;Custody and safekeeping accounts;RCT;11
+20251231;276579;RCONB927;63601;20260130;Corporate and municipal trusteeships;RCT;M2a
+20251231;276579;RCONB928;106967840;20260130;Corporate and municipal trusteeships;RCT;M2a
+20251231;276579;RCONB929;3070;20260130;Transfer agent, registrar, paying agent, and other corporate agency;RCT;M2b
+20251231;276579;RCONB945;0;20260130;Total collective investment funds (sum of Memorandum items 3.a through 3.g);RCT;M3h
+20251231;276579;RCONB946;0;20260130;Total collective investment funds (sum of Memorandum items 3.a through 3.g);RCT;M3h
+20251231;276579;RCONB987;27264;20260130;Federal funds sold;RC;3a
+20251231;276579;RCONB989;1392980;20260130;Securities purchased under agreements to resell;RC;3b
+20251231;276579;RCONB993;244279;20260130;Federal funds purchased;RC;14a
+20251231;276579;RCONB995;492592;20260130;Securities sold under agreements to repurchase;RC;14b
+20251231;276579;RCONC001;0;20260130;Corporate trust and agency accounts;RCT;6
+20251231;276579;RCONC002;19949;20260130;Corporate trust and agency accounts;RCT;6
+20251231;276579;RCONC010;375096;20260130;Derivatives with a positive fair value held for purposes other than trading;RCF;6c
+20251231;276579;RCONC012;260291;20260130;Derivatives with a negative fair value held for purposes other than trading;RCG;4d
+20251231;276579;RCONC026;0;20260130;Asset-backed securities (ABS);RCB;5a
+20251231;276579;RCONC027;16;20260130;Asset-backed securities (ABS);RCB;5a
+20251231;276579;RCONC219;0;20260130;Gross positive fair value;RCL;7b1
+20251231;276579;RCONC220;113;20260130;Gross negative fair value;RCL;7b2
+20251231;276579;RCONC221;408;20260130;Gross positive fair value;RCL;7b1
+20251231;276579;RCONC222;0;20260130;Gross negative fair value;RCL;7b2
+20251231;276579;RCONC223;0;20260130;Sales for which the reporting bank is the acquiring bank;RCL;11a
+20251231;276579;RCONC224;818;20260130;Sales for which the reporting bank is the agent bank with risk;RCL;11b
+20251231;276579;RCONC226;0;20260130;Loans and leases held for sale (included in Schedule RC-N, items 1 through 8, above);RCN;M5
+20251231;276579;RCONC229;85868;20260130;Secured by first liens;RCN;1c2a
+20251231;276579;RCONC230;684;20260130;Secured by junior liens;RCN;1c2b
+20251231;276579;RCONC236;8536;20260130;Secured by first liens;RCN;1c2a
+20251231;276579;RCONC237;174;20260130;Secured by first liens;RCN;1c2a
+20251231;276579;RCONC238;4;20260130;Secured by junior liens;RCN;1c2b
+20251231;276579;RCONC239;0;20260130;Secured by junior liens;RCN;1c2b
+20251231;276579;RCONC240;0;20260130;Loans and leases held for sale (included in Schedule RC-N, items 1 through 8, above);RCN;M5
+20251231;276579;RCONC241;0;20260130;Loans and leases held for sale (included in Schedule RC-N, items 1 through 8, above);RCN;M5
+20251231;276579;RCONC407;0;20260130;Outstanding credit card fees and finance charges;RCS;M4
+20251231;276579;RCONC410;173055;20260130;Additions to nonaccrual assets during the previous six months;RCN;M7
+20251231;276579;RCONC411;2890;20260130;Nonaccrual assets sold during the previous six months;RCN;M8
+20251231;276579;RCONC968;677267;20260130;Credit default swaps;RCL;7a1
+20251231;276579;RCONC969;615715;20260130;Credit default swaps;RCL;7a1
+20251231;276579;RCONC970;0;20260130;Total return swaps;RCL;7a2
+20251231;276579;RCONC971;0;20260130;Total return swaps;RCL;7a2
+20251231;276579;RCONC972;0;20260130;Credit options;RCL;7a3
+20251231;276579;RCONC973;0;20260130;Credit options;RCL;7a3
+20251231;276579;RCONC974;0;20260130;Other credit derivatives;RCL;7a4
+20251231;276579;RCONC975;0;20260130;Other credit derivatives;RCL;7a4
+20251231;276579;RCONC978;0;20260130;Standby letters of credit issued by another party (e.g., a Federal Home Loan Bank) on the bank's behalf;RCL;9c
+20251231;276579;RCONC988;0;20260130;Asset-backed securities (ABS);RCB;5a
+20251231;276579;RCONC989;16;20260130;Asset-backed securities (ABS);RCB;5a
+20251231;276579;RCOND957;2770725;20260130;Cash and balances due from depository institutions;RCRII;1
+20251231;276579;RCOND958;2425847;20260130;Cash and balances due from depository institutions;RCRII;1
+20251231;276579;RCOND959;334875;20260130;Cash and balances due from depository institutions;RCRII;1
+20251231;276579;RCOND960;5930;20260130;Cash and balances due from depository institutions;RCRII;1
+20251231;276579;RCOND961;8867384;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCOND962;867064;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCOND963;9528456;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCOND964;47226;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCOND965;16554;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCOND967;5355292;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCOND968;4800324;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCOND969;264478;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCOND970;25000;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCOND971;27264;20260130;Federal funds sold;RCRII;3a
+20251231;276579;RCOND972;0;20260130;Federal funds sold;RCRII;3a
+20251231;276579;RCOND973;27264;20260130;Federal funds sold;RCRII;3a
+20251231;276579;RCOND974;0;20260130;Federal funds sold;RCRII;3a
+20251231;276579;RCOND976;63944;20260130;Trading assets;RCRII;7
+20251231;276579;RCOND977;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCOND978;37543;20260130;Trading assets;RCRII;7
+20251231;276579;RCOND979;26401;20260130;Trading assets;RCRII;7
+20251231;276579;RCOND980;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCOND981;6106506;20260130;All other assets;RCRII;8
+20251231;276579;RCOND982;104593;20260130;All other assets;RCRII;8
+20251231;276579;RCOND983;188919;20260130;All other assets;RCRII;8
+20251231;276579;RCOND984;67088;20260130;All other assets;RCRII;8
+20251231;276579;RCOND985;3604342;20260130;All other assets;RCRII;8
+20251231;276579;RCOND987;8869591;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCOND988;17248016;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCOND989;13942045;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCOND990;48571304;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCOND991;643382;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCOND992;643382;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCOND993;79260;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCOND994;43859;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCOND995;0;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCOND996;520262;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCOND997;287641;20260130;Performance standby letters of credit and transaction-related contingent items;RCRII;13
+20251231;276579;RCOND998;143821;20260130;Performance standby letters of credit and transaction-related contingent items;RCRII;13
+20251231;276579;RCOND999;9252;20260130;Performance standby letters of credit and transaction-related contingent items;RCRII;13
+20251231;276579;RCONF045;354721;20260130;Amount of retirement deposit accounts of $250,000 or less;RCO;M1c1
+20251231;276579;RCONF046;18718;20260130;Number of retirement deposit accounts of $250,000 or less;RCO;M1c2
+20251231;276579;RCONF047;38184;20260130;Amount of retirement deposit accounts of more than $250,000;RCO;M1d1
+20251231;276579;RCONF048;103;20260130;Number of retirement deposit accounts of more than $250,000;RCO;M1d2
+20251231;276579;RCONF049;33799314;20260130;Amount of deposit accounts (excluding retirement accounts) of $250,000 or less;RCO;M1a1
+20251231;276579;RCONF050;1412447;20260130;Number of deposit accounts (excluding retirement accounts) of $250,000 or less;RCO;M1a2
+20251231;276579;RCONF051;42567961;20260130;Amount of deposit accounts (excluding retirement accounts) of more than $250,000;RCO;M1b1
+20251231;276579;RCONF052;37533;20260130;Number of deposit accounts (excluding retirement accounts) of more than $250,000;RCO;M1b2
+20251231;276579;RCONF055;2000000;20260130;One year or less;RCM;5a1a
+20251231;276579;RCONF056;0;20260130;Over one year through three years;RCM;5a1b
+20251231;276579;RCONF057;0;20260130;Over three years through five years;RCM;5a1c
+20251231;276579;RCONF058;0;20260130;Over five years;RCM;5a1d
+20251231;276579;RCONF059;0;20260130;Structured advances (included in items 5.a.(1)(a) - (d) above);RCM;5a3
+20251231;276579;RCONF060;137820;20260130;One year or less;RCM;5b1a
+20251231;276579;RCONF061;519145;20260130;Over one year through three years;RCM;5b1b
+20251231;276579;RCONF062;31180;20260130;Over three years through five years;RCM;5b1c
+20251231;276579;RCONF063;203541;20260130;Over five years;RCM;5b1d
+20251231;276579;RCONF064;0;20260130;Amount of "Federal funds purchased" that are secured (included in Schedule RC, item 14.a);RCM;10a
+20251231;276579;RCONF065;257501;20260130;Amount of "Other borrowings" that are secured (included in Schedule RC-M, items 5.b.(1)(a) - (d));RCM;10b
+20251231;276579;RCONF158;1185365;20260130;1-4 family residential construction loans;RCCI;1a1
+20251231;276579;RCONF159;2041896;20260130;Other construction loans and all land development and other land loans;RCCI;1a2
+20251231;276579;RCONF160;8583618;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCCI;1e1
+20251231;276579;RCONF161;8019534;20260130;Loans secured by other nonfarm nonresidential properties;RCCI;1e2
+20251231;276579;RCONF162;0;20260130;Leases to individuals for household, family, and other personal expenditures (i.e., consumer leases);RCCI;10a
+20251231;276579;RCONF163;367259;20260130;All other leases;RCCI;10b
+20251231;276579;RCONF164;1022134;20260130;1-4 family residential construction loan commitments;RCL;1c1a
+20251231;276579;RCONF165;3408921;20260130;Commercial real estate, other construction loan, and land development loan commitments;RCL;1c1b
+20251231;276579;RCONF166;0;20260130;Leases to individuals for household, family, and other personal expenditures (included in Schedule RC-N, item 8, above);RCN;M3d
+20251231;276579;RCONF167;0;20260130;Leases to individuals for household, family, and other personal expenditures (included in Schedule RC-N, item 8, above);RCN;M3d
+20251231;276579;RCONF168;0;20260130;Leases to individuals for household, family, and other personal expenditures (included in Schedule RC-N, item 8, above);RCN;M3d
+20251231;276579;RCONF172;0;20260130;1-4 family residential construction loans;RCN;1a1
+20251231;276579;RCONF173;74;20260130;Other construction loans and all land development and other land loans;RCN;1a2
+20251231;276579;RCONF174;0;20260130;1-4 family residential construction loans;RCN;1a1
+20251231;276579;RCONF175;0;20260130;Other construction loans and all land development and other land loans;RCN;1a2
+20251231;276579;RCONF176;441;20260130;1-4 family residential construction loans;RCN;1a1
+20251231;276579;RCONF177;108;20260130;Other construction loans and all land development and other land loans;RCN;1a2
+20251231;276579;RCONF178;3784;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCN;1e1
+20251231;276579;RCONF179;1042;20260130;Loans secured by other nonfarm nonresidential properties;RCN;1e2
+20251231;276579;RCONF180;757;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCN;1e1
+20251231;276579;RCONF181;540;20260130;Loans secured by other nonfarm nonresidential properties;RCN;1e2
+20251231;276579;RCONF182;38133;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCN;1e1
+20251231;276579;RCONF183;72028;20260130;Loans secured by other nonfarm nonresidential properties;RCN;1e2
+20251231;276579;RCONF230;0;20260130;Total amount of closed-end loans with negative amortization features secured by 1-4 family residential properties (included in Schedule RC-C, part I, items 1.c.(2)(a) and 1.c.(2)(b));RCCI;M8a
+20251231;276579;RCONF233;97565;20260130;Individual Retirement Accounts (IRAs) and Keogh Plan accounts of $100,000 or more included in Memorandum items 2.c and 2.d above;RCE;M2e
+20251231;276579;RCONF236;76760180;20260130;Total deposit liabilities before exclusions (gross) as defined in Section 3(l) of the Federal Deposit Insurance Act and FDIC regulations;RCO;1
+20251231;276579;RCONF237;0;20260130;Total allowable exclusions, including interest accrued and unpaid on allowable exclusions;RCO;2
+20251231;276579;RCONF240;0;20260130;Nontrading securities at fair value with changes in fair value reported in current earnings (included in Schedule RC-Q, item 5.b, above);RCQ;5b1
+20251231;276579;RCONF241;0;20260130;Nontrading securities at fair value with changes in fair value reported in current earnings (included in Schedule RC-Q, item 5.b, above);RCQ;5b1
+20251231;276579;RCONF242;0;20260130;Nontrading securities at fair value with changes in fair value reported in current earnings (included in Schedule RC-Q, item 5.b, above);RCQ;5b1
+20251231;276579;RCONF252;0;20260130;Deposits;RCQ;8
+20251231;276579;RCONF253;0;20260130;Deposits;RCQ;8
+20251231;276579;RCONF254;0;20260130;Deposits;RCQ;8
+20251231;276579;RCONF576;8000;20260130;Loans secured by 1-4 family residential properties;RCCI;M1b
+20251231;276579;RCONF577;20426;20260130;Loans secured by 1-4 family residential properties in process of foreclosure (included in Schedule RC-C, part I, items 1.c.(1), 1.c.(2)(a), and 1.c.(2)(b));RCCI;M9
+20251231;276579;RCONF585;0;20260130;Commercial and industrial loans;RCQ;M3b
+20251231;276579;RCONF589;0;20260130;Other loans;RCQ;M3d
+20251231;276579;RCONF597;0;20260130;Commercial and industrial loans;RCQ;M4b
+20251231;276579;RCONF601;0;20260130;Other loans;RCQ;M4d
+20251231;276579;RCONF614;0;20260130;Commercial and industrial loans;RCD;6b
+20251231;276579;RCONF618;0;20260130;Other loans;RCD;6d
+20251231;276579;RCONF624;0;20260130;Other trading liabilities;RCD;13b
+20251231;276579;RCONF632;0;20260130;Commercial and industrial loans;RCD;M1b
+20251231;276579;RCONF636;0;20260130;Other loans;RCD;M1d
+20251231;276579;RCONF661;0;20260130;Loans secured by 1-4 family residential properties;RCN;M1b
+20251231;276579;RCONF662;0;20260130;Loans secured by 1-4 family residential properties;RCN;M1b
+20251231;276579;RCONF663;19264;20260130;Loans secured by 1-4 family residential properties;RCN;M1b
+20251231;276579;RCONF684;0;20260130;Nontrading securities at fair value with changes in fair value reported in current earnings (included in Schedule RC-Q, item 5.b, above);RCQ;5b1
+20251231;276579;RCONF686;0;20260130;Deposits;RCQ;8
+20251231;276579;RCONF692;0;20260130;Nontrading securities at fair value with changes in fair value reported in current earnings (included in Schedule RC-Q, item 5.b, above);RCQ;5b1
+20251231;276579;RCONF694;0;20260130;Deposits;RCQ;8
+20251231;276579;RCONF699;2866;20260130;1-4 family residential mortgages serviced for others that are in process of foreclosure at quarter-end (includes closed-end and open-end loans);RCS;M2d
+20251231;276579;RCONFT04;259814;20260130;1-4 family residential mortgage loans sold during the quarter;RCP;3
+20251231;276579;RCONFT05;113506;20260130;1-4 family residential mortgage loans held for sale or trading at quarter-end (included in Schedule RC, items 4.a and 5);RCP;4
+20251231;276579;RCONFT33;309410;20260130;Computer software;RCF;6e
+20251231;276579;RCONG091;389653;20260130;Loans secured by real estate;RCCI;M12a
+20251231;276579;RCONG092;741049;20260130;Loans secured by real estate;RCCI;M12a
+20251231;276579;RCONG093;2815;20260130;Loans secured by real estate;RCCI;M12a
+20251231;276579;RCONG094;15563;20260130;Commercial and industrial loans;RCCI;M12b
+20251231;276579;RCONG095;21580;20260130;Commercial and industrial loans;RCCI;M12b
+20251231;276579;RCONG096;220;20260130;Commercial and industrial loans;RCCI;M12b
+20251231;276579;RCONG097;1123;20260130;Loans to individuals for household, family, and other personal expenditures;RCCI;M12c
+20251231;276579;RCONG098;1184;20260130;Loans to individuals for household, family, and other personal expenditures;RCCI;M12c
+20251231;276579;RCONG099;2;20260130;Loans to individuals for household, family, and other personal expenditures;RCCI;M12c
+20251231;276579;RCONG100;0;20260130;All other loans and all leases;RCCI;M12d
+20251231;276579;RCONG101;0;20260130;All other loans and all leases;RCCI;M12d
+20251231;276579;RCONG102;0;20260130;All other loans and all leases;RCCI;M12d
+20251231;276579;RCONG105;7179703;20260130;Total equity capital (sum of items 27.a and 27.b);RC;28
+20251231;276579;RCONG300;9551;20260130;Guaranteed by GNMA;RCB;4a1
+20251231;276579;RCONG301;9656;20260130;Guaranteed by GNMA;RCB;4a1
+20251231;276579;RCONG302;431507;20260130;Guaranteed by GNMA;RCB;4a1
+20251231;276579;RCONG303;418794;20260130;Guaranteed by GNMA;RCB;4a1
+20251231;276579;RCONG304;5863803;20260130;Issued by FNMA and FHLMC;RCB;4a2
+20251231;276579;RCONG305;5947602;20260130;Issued by FNMA and FHLMC;RCB;4a2
+20251231;276579;RCONG306;2331020;20260130;Issued by FNMA and FHLMC;RCB;4a2
+20251231;276579;RCONG307;2163185;20260130;Issued by FNMA and FHLMC;RCB;4a2
+20251231;276579;RCONG308;133;20260130;Other pass-through securities;RCB;4a3
+20251231;276579;RCONG309;132;20260130;Other pass-through securities;RCB;4a3
+20251231;276579;RCONG310;3032;20260130;Other pass-through securities;RCB;4a3
+20251231;276579;RCONG311;2678;20260130;Other pass-through securities;RCB;4a3
+20251231;276579;RCONG312;2586276;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b1
+20251231;276579;RCONG313;2588125;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b1
+20251231;276579;RCONG314;343663;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b1
+20251231;276579;RCONG315;308707;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b1
+20251231;276579;RCONG316;0;20260130;Collateralized by MBS issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b2
+20251231;276579;RCONG317;0;20260130;Collateralized by MBS issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b2
+20251231;276579;RCONG318;1;20260130;Collateralized by MBS issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b2
+20251231;276579;RCONG319;1;20260130;Collateralized by MBS issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4b2
+20251231;276579;RCONG320;0;20260130;All other residential MBS;RCB;4b3
+20251231;276579;RCONG321;0;20260130;All other residential MBS;RCB;4b3
+20251231;276579;RCONG322;0;20260130;All other residential MBS;RCB;4b3
+20251231;276579;RCONG323;0;20260130;All other residential MBS;RCB;4b3
+20251231;276579;RCONG348;0;20260130;Trust preferred securities issued by financial institutions;RCB;M6a
+20251231;276579;RCONG349;0;20260130;Trust preferred securities issued by financial institutions;RCB;M6a
+20251231;276579;RCONG350;0;20260130;Trust preferred securities issued by financial institutions;RCB;M6a
+20251231;276579;RCONG351;0;20260130;Trust preferred securities issued by financial institutions;RCB;M6a
+20251231;276579;RCONG352;0;20260130;Trust preferred securities issued by real estate investment trusts;RCB;M6b
+20251231;276579;RCONG353;0;20260130;Trust preferred securities issued by real estate investment trusts;RCB;M6b
+20251231;276579;RCONG354;0;20260130;Trust preferred securities issued by real estate investment trusts;RCB;M6b
+20251231;276579;RCONG355;0;20260130;Trust preferred securities issued by real estate investment trusts;RCB;M6b
+20251231;276579;RCONG356;0;20260130;Corporate and similar loans;RCB;M6c
+20251231;276579;RCONG357;0;20260130;Corporate and similar loans;RCB;M6c
+20251231;276579;RCONG358;0;20260130;Corporate and similar loans;RCB;M6c
+20251231;276579;RCONG359;0;20260130;Corporate and similar loans;RCB;M6c
+20251231;276579;RCONG360;0;20260130;1-4 family residential MBS issued or guaranteed by U.S. government-sponsored enterprises (GSEs);RCB;M6d
+20251231;276579;RCONG361;0;20260130;1-4 family residential MBS issued or guaranteed by U.S. government-sponsored enterprises (GSEs);RCB;M6d
+20251231;276579;RCONG362;0;20260130;1-4 family residential MBS issued or guaranteed by U.S. government-sponsored enterprises (GSEs);RCB;M6d
+20251231;276579;RCONG363;0;20260130;1-4 family residential MBS issued or guaranteed by U.S. government-sponsored enterprises (GSEs);RCB;M6d
+20251231;276579;RCONG364;0;20260130;1-4 family residential MBS not issued or guaranteed by GSEs;RCB;M6e
+20251231;276579;RCONG365;0;20260130;1-4 family residential MBS not issued or guaranteed by GSEs;RCB;M6e
+20251231;276579;RCONG366;0;20260130;1-4 family residential MBS not issued or guaranteed by GSEs;RCB;M6e
+20251231;276579;RCONG367;0;20260130;1-4 family residential MBS not issued or guaranteed by GSEs;RCB;M6e
+20251231;276579;RCONG368;0;20260130;Diversified (mixed) pools of structured financial products;RCB;M6f
+20251231;276579;RCONG369;0;20260130;Diversified (mixed) pools of structured financial products;RCB;M6f
+20251231;276579;RCONG370;0;20260130;Diversified (mixed) pools of structured financial products;RCB;M6f
+20251231;276579;RCONG371;0;20260130;Diversified (mixed) pools of structured financial products;RCB;M6f
+20251231;276579;RCONG372;0;20260130;Other collateral or reference assets;RCB;M6g
+20251231;276579;RCONG373;0;20260130;Other collateral or reference assets;RCB;M6g
+20251231;276579;RCONG374;348608;20260130;Other collateral or reference assets;RCB;M6g
+20251231;276579;RCONG375;297066;20260130;Other collateral or reference assets;RCB;M6g
+20251231;276579;RCONG378;43210965;20260130;Pledged loans and leases;RCCI;M14
+20251231;276579;RCONG379;0;20260130;Residential mortgage pass-through securities issued or guaranteed by FNMA, FHLMC, or GNMA;RCD;4a
+20251231;276579;RCONG380;0;20260130;Other residential MBS issued or guaranteed by U.S. Government agencies or sponsored agencies (include CMOs, REMICs, and stripped MBS);RCD;4b
+20251231;276579;RCONG381;0;20260130;All other residential MBS;RCD;4c
+20251231;276579;RCONG386;0;20260130;All other debt securities;RCD;5b
+20251231;276579;RCONG391;1269010;20260130;All other assets;RCQ;6
+20251231;276579;RCONG392;0;20260130;All other assets;RCQ;6
+20251231;276579;RCONG395;160099;20260130;All other assets;RCQ;6
+20251231;276579;RCONG396;933354;20260130;All other assets;RCQ;6
+20251231;276579;RCONG401;0;20260130;Sold protection;RCL;7c1a
+20251231;276579;RCONG402;0;20260130;Purchased protection;RCL;7c1b
+20251231;276579;RCONG403;677267;20260130;Sold protection;RCL;7c2a
+20251231;276579;RCONG404;0;20260130;Purchased protection that is recognized as a guarantee for regulatory capital purposes;RCL;7c2b
+20251231;276579;RCONG405;615715;20260130;Purchased protection that is not recognized as a guarantee for regulatory capital purposes;RCL;7c2c
+20251231;276579;RCONG406;25007;20260130;Investment grade;RCL;7d1a
+20251231;276579;RCONG407;106781;20260130;Investment grade;RCL;7d1a
+20251231;276579;RCONG408;16163;20260130;Investment grade;RCL;7d1a
+20251231;276579;RCONG409;56951;20260130;Subinvestment grade;RCL;7d1b
+20251231;276579;RCONG410;421811;20260130;Subinvestment grade;RCL;7d1b
+20251231;276579;RCONG411;50554;20260130;Subinvestment grade;RCL;7d1b
+20251231;276579;RCONG412;0;20260130;Investment grade;RCL;7d2a
+20251231;276579;RCONG413;64000;20260130;Investment grade;RCL;7d2a
+20251231;276579;RCONG414;1353;20260130;Investment grade;RCL;7d2a
+20251231;276579;RCONG415;132279;20260130;Subinvestment grade;RCL;7d2b
+20251231;276579;RCONG416;281670;20260130;Subinvestment grade;RCL;7d2b
+20251231;276579;RCONG417;136413;20260130;Subinvestment grade;RCL;7d2b
+20251231;276579;RCONG418;235239;20260130;Net current credit exposure;RCL;16a
+20251231;276579;RCONG422;70038;20260130;Net current credit exposure;RCL;16a
+20251231;276579;RCONG423;232118;20260130;Cash - U.S. dollar;RCL;16b1
+20251231;276579;RCONG427;0;20260130;Cash - U.S. dollar;RCL;16b1
+20251231;276579;RCONG428;0;20260130;Cash - Other currencies;RCL;16b2
+20251231;276579;RCONG432;0;20260130;Cash - Other currencies;RCL;16b2
+20251231;276579;RCONG433;0;20260130;U.S. Treasury securities;RCL;16b3
+20251231;276579;RCONG437;0;20260130;U.S. Treasury securities;RCL;16b3
+20251231;276579;RCONG453;0;20260130;All other collateral;RCL;16b7
+20251231;276579;RCONG457;0;20260130;All other collateral;RCL;16b7
+20251231;276579;RCONG458;232118;20260130;Total fair value of collateral (sum of items 16.b.(1) through (7));RCL;16b8
+20251231;276579;RCONG462;0;20260130;Total fair value of collateral (sum of items 16.b.(1) through (7));RCL;16b8
+20251231;276579;RCONG463;true;20260130;Does the bank act as trustee or custodian for Individual Retirement Accounts, Health Savings Accounts, and other similar accounts?;RCM;11
+20251231;276579;RCONG464;true;20260130;Does the bank provide custody, safekeeping, or other services involving the acceptance of orders for the sale or purchase of securities?;RCM;12
+20251231;276579;RCONG465;134973;20260130;One year or less;RCO;7a
+20251231;276579;RCONG466;499212;20260130;Over one year through three years;RCO;7b
+20251231;276579;RCONG467;0;20260130;Over three years through five years;RCO;7c
+20251231;276579;RCONG468;0;20260130;Over five years;RCO;7d
+20251231;276579;RCONG469;0;20260130;One year or less;RCO;8a
+20251231;276579;RCONG470;0;20260130;Over one year through three years;RCO;8b
+20251231;276579;RCONG471;465744;20260130;Over three years through five years;RCO;8c
+20251231;276579;RCONG472;503372;20260130;Over five years;RCO;8d
+20251231;276579;RCONG474;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCQ;1
+20251231;276579;RCONG475;1524935;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCQ;1
+20251231;276579;RCONG476;7795945;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCQ;1
+20251231;276579;RCONG477;1;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCQ;1
+20251231;276579;RCONG483;71304;20260130;Loans and leases held for sale;RCQ;3
+20251231;276579;RCONG484;0;20260130;Loans and leases held for sale;RCQ;3
+20251231;276579;RCONG485;0;20260130;Loans and leases held for sale;RCQ;3
+20251231;276579;RCONG486;71304;20260130;Loans and leases held for sale;RCQ;3
+20251231;276579;RCONG487;0;20260130;Loans and leases held for sale;RCQ;3
+20251231;276579;RCONG488;0;20260130;Loans and leases held for investment;RCQ;4
+20251231;276579;RCONG489;0;20260130;Loans and leases held for investment;RCQ;4
+20251231;276579;RCONG490;0;20260130;Loans and leases held for investment;RCQ;4
+20251231;276579;RCONG491;0;20260130;Loans and leases held for investment;RCQ;4
+20251231;276579;RCONG492;0;20260130;Loans and leases held for investment;RCQ;4
+20251231;276579;RCONG493;0;20260130;Derivative assets;RCQ;5a
+20251231;276579;RCONG494;0;20260130;Derivative assets;RCQ;5a
+20251231;276579;RCONG495;0;20260130;Derivative assets;RCQ;5a
+20251231;276579;RCONG496;0;20260130;Derivative assets;RCQ;5a
+20251231;276579;RCONG497;63944;20260130;Other trading assets;RCQ;5b
+20251231;276579;RCONG498;0;20260130;Other trading assets;RCQ;5b
+20251231;276579;RCONG499;0;20260130;Other trading assets;RCQ;5b
+20251231;276579;RCONG500;63944;20260130;Other trading assets;RCQ;5b
+20251231;276579;RCONG501;0;20260130;Other trading assets;RCQ;5b
+20251231;276579;RCONG502;10725139;20260130;Total assets measured at fair value on a recurring basis (sum of items 1 through 5.b plus item 6);RCQ;7
+20251231;276579;RCONG503;0;20260130;Total assets measured at fair value on a recurring basis (sum of items 1 through 5.b plus item 6);RCQ;7
+20251231;276579;RCONG504;1685034;20260130;Total assets measured at fair value on a recurring basis (sum of items 1 through 5.b plus item 6);RCQ;7
+20251231;276579;RCONG505;8864547;20260130;Total assets measured at fair value on a recurring basis (sum of items 1 through 5.b plus item 6);RCQ;7
+20251231;276579;RCONG506;175558;20260130;Total assets measured at fair value on a recurring basis (sum of items 1 through 5.b plus item 6);RCQ;7
+20251231;276579;RCONG512;0;20260130;Derivative liabilities;RCQ;10a
+20251231;276579;RCONG513;0;20260130;Derivative liabilities;RCQ;10a
+20251231;276579;RCONG514;0;20260130;Derivative liabilities;RCQ;10a
+20251231;276579;RCONG515;0;20260130;Derivative liabilities;RCQ;10a
+20251231;276579;RCONG516;0;20260130;Other trading liabilities;RCQ;10b
+20251231;276579;RCONG517;0;20260130;Other trading liabilities;RCQ;10b
+20251231;276579;RCONG518;0;20260130;Other trading liabilities;RCQ;10b
+20251231;276579;RCONG519;0;20260130;Other trading liabilities;RCQ;10b
+20251231;276579;RCONG520;0;20260130;Other trading liabilities;RCQ;10b
+20251231;276579;RCONG531;395264;20260130;Total liabilities measured at fair value on a recurring basis (sum of items 8 through 13);RCQ;14
+20251231;276579;RCONG532;0;20260130;Total liabilities measured at fair value on a recurring basis (sum of items 8 through 13);RCQ;14
+20251231;276579;RCONG533;134973;20260130;Total liabilities measured at fair value on a recurring basis (sum of items 8 through 13);RCQ;14
+20251231;276579;RCONG534;260291;20260130;Total liabilities measured at fair value on a recurring basis (sum of items 8 through 13);RCQ;14
+20251231;276579;RCONG535;0;20260130;Total liabilities measured at fair value on a recurring basis (sum of items 8 through 13);RCQ;14
+20251231;276579;RCONG541;360118;20260130;Nontrading derivative assets;RCQ;M1b
+20251231;276579;RCONG544;360118;20260130;Nontrading derivative assets;RCQ;M1b
+20251231;276579;RCONG546;573236;20260130;Amount of component;RCQ;M1c2
+20251231;276579;RCONG549;573236;20260130;Amount of component;RCQ;M1c2
+20251231;276579;RCONG566;260291;20260130;Nontrading derivative liabilities;RCQ;M2b
+20251231;276579;RCONG569;260291;20260130;Nontrading derivative liabilities;RCQ;M2b
+20251231;276579;RCONG571;134973;20260130;Amount of component;RCQ;M2c2
+20251231;276579;RCONG573;134973;20260130;Amount of component;RCQ;M2c2
+20251231;276579;RCONG603;27797;20260130;Performance standby letters of credit and transaction-related contingent items;RCRII;13
+20251231;276579;RCONG604;0;20260130;Performance standby letters of credit and transaction-related contingent items;RCRII;13
+20251231;276579;RCONG605;106772;20260130;Performance standby letters of credit and transaction-related contingent items;RCRII;13
+20251231;276579;RCONG606;26761;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONG607;5352;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONG608;139;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONG609;84;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONG610;0;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONG611;5129;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONG612;0;20260130;Retained recourse on small business obligations sold with recourse;RCRII;15
+20251231;276579;RCONG613;0;20260130;Retained recourse on small business obligations sold with recourse;RCRII;15
+20251231;276579;RCONG614;0;20260130;Retained recourse on small business obligations sold with recourse;RCRII;15
+20251231;276579;RCONG615;0;20260130;Retained recourse on small business obligations sold with recourse;RCRII;15
+20251231;276579;RCONG616;0;20260130;Retained recourse on small business obligations sold with recourse;RCRII;15
+20251231;276579;RCONG617;0;20260130;Retained recourse on small business obligations sold with recourse;RCRII;15
+20251231;276579;RCONG618;367232;20260130;All other off-balance sheet liabilities;RCRII;17
+20251231;276579;RCONG619;367232;20260130;All other off-balance sheet liabilities;RCRII;17
+20251231;276579;RCONG620;3930;20260130;All other off-balance sheet liabilities;RCRII;17
+20251231;276579;RCONG621;167;20260130;All other off-balance sheet liabilities;RCRII;17
+20251231;276579;RCONG622;272097;20260130;All other off-balance sheet liabilities;RCRII;17
+20251231;276579;RCONG623;91037;20260130;All other off-balance sheet liabilities;RCRII;17
+20251231;276579;RCONG624;16601122;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONG625;8300561;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONG626;7384;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONG627;42755;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONG628;46379;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONG629;8188715;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONG630;10860722;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONG631;17897631;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONG632;14260573;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONG633;58019854;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONG634;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONG635;3579526;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONG636;7130287;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONG637;58019854;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONG641;69142316;20260130;Total risk-weighted assets (item 28 minus items 29 and 30);RCRII;31
+20251231;276579;RCONG642;359469;20260130;Current credit exposure across all derivative contracts covered by the regulatory capital rules;RCRII;M1
+20251231;276579;RCONG803;1751193;20260130;Brokered reciprocal deposits (included in Schedule RC-E, Memorandum item 1.b);RCO;9
+20251231;276579;RCONG804;175557;20260130;All other assets;RCQ;6
+20251231;276579;RCONG805;395264;20260130;All other liabilities;RCQ;13
+20251231;276579;RCONG806;0;20260130;All other liabilities;RCQ;13
+20251231;276579;RCONG807;134973;20260130;All other liabilities;RCQ;13
+20251231;276579;RCONG808;260291;20260130;All other liabilities;RCQ;13
+20251231;276579;RCONG809;0;20260130;All other liabilities;RCQ;13
+20251231;276579;RCONH171;1392980;20260130;Securities purchased under agreements to resell;RCRII;3b
+20251231;276579;RCONH172;1392980;20260130;Securities purchased under agreements to resell;RCRII;3b
+20251231;276579;RCONH173;0;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONH174;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONH175;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONH176;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONH177;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONH178;0;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONH179;0;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONH180;0;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONH181;0;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONH182;0;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONH185;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONH186;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONH187;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONH188;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONH191;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH193;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH194;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH195;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH196;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH197;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH198;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH199;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH200;0;20260130;Unsettled transactions (failed trades);RCRII;22
+20251231;276579;RCONH271;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONH272;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONH273;0;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONH274;0;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONH275;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONH276;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONH277;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONH278;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONH279;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONH280;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONH281;0;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONH282;0;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONH283;0;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONH284;0;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONH285;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONH286;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONH287;0;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONH288;0;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONH290;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONH291;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONH292;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONH293;23678;20260130;All other assets;RCRII;8
+20251231;276579;RCONH294;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONH295;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONH296;32823;20260130;Separate account bank-owned life insurance;RCRII;8a
+20251231;276579;RCONH297;7854;20260130;Separate account bank-owned life insurance;RCRII;8a
+20251231;276579;RCONH298;0;20260130;Default fund contributions to central counterparties;RCRII;8b
+20251231;276579;RCONH299;0;20260130;Default fund contributions to central counterparties;RCRII;8b
+20251231;276579;RCONH300;32823;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONH301;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONH302;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONH303;0;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONH304;0;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONH307;0;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONH308;0;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONH309;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONH310;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONHJ74;0;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCONHJ75;0;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCONHJ76;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONHJ77;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONHJ78;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONHJ79;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONHJ80;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONHJ81;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONHJ82;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONHJ83;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONHJ84;0;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONHJ85;0;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONHJ86;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONHJ87;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONHJ88;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONHJ89;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONHJ90;0;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONHJ91;0;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONHJ92;0;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCONHJ93;0;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCONHJ94;0;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONHJ95;0;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONHJ96;0;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONHJ97;0;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONHJ98;0;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONHJ99;0;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONHK00;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONHK01;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONHK05;5588338;20260130;Brokered deposits of $250,000 or less (fully insured brokered deposits);RCE;M1c
+20251231;276579;RCONHK06;5588338;20260130;Brokered deposits of $250,000 or less with a remaining maturity of one year or less (included in Memorandum item 1.c above);RCE;M1d1
+20251231;276579;RCONHK07;3836001;20260130;Three months or less;RCE;M3a1
+20251231;276579;RCONHK08;3317043;20260130;Over three months through 12 months;RCE;M3a2
+20251231;276579;RCONHK09;61297;20260130;Over one year through three years;RCE;M3a3
+20251231;276579;RCONHK10;26355;20260130;Over three years;RCE;M3a4
+20251231;276579;RCONHK11;7153044;20260130;Time deposits of $250,000 or less with a REMAINING MATURITY of one year or less (included in Memorandum items 3.a.(1) and 3.a.(2) above);RCE;M3b
+20251231;276579;RCONHK12;1450798;20260130;Three months or less;RCE;M4a1
+20251231;276579;RCONHK13;1171975;20260130;Over three months through 12 months;RCE;M4a2
+20251231;276579;RCONHK14;34707;20260130;Over one year through three years;RCE;M4a3
+20251231;276579;RCONHK15;8498;20260130;Over three years;RCE;M4a4
+20251231;276579;RCONHK16;7449115;20260130;Time deposits of $250,000 or less;RCK;11b
+20251231;276579;RCONHK17;2722540;20260130;Time deposits of more than $250,000;RCK;11c
+20251231;276579;RCONHK25;588788;20260130;Total loan modifications to borrowers experiencing financial difficulty that are in compliance with their modified terms (sum of Memorandum items 1.a.(1) through 1.f);RCCI;M1g
+20251231;276579;RCONHK26;14876;20260130;Total loan modifications to borrowers experiencing financial difficulty included in Schedule RC-N, items 1 through 7, above (sum of items Memorandum item 1.a.(1) through 1.e plus 1.f);RCN;M1g
+20251231;276579;RCONHK27;0;20260130;Total loan modifications to borrowers experiencing financial difficulty included in Schedule RC-N, items 1 through 7, above (sum of items Memorandum item 1.a.(1) through 1.e plus 1.f);RCN;M1g
+20251231;276579;RCONHK28;58848;20260130;Total loan modifications to borrowers experiencing financial difficulty included in Schedule RC-N, items 1 through 7, above (sum of items Memorandum item 1.a.(1) through 1.e plus 1.f);RCN;M1g
+20251231;276579;RCONHT50;136914;20260130;U.S. Government agency and sponsored agency obligations (exclude mortgage-backed securities);RCB;2
+20251231;276579;RCONHT51;133680;20260130;U.S. Government agency and sponsored agency obligations (exclude mortgage-backed securities);RCB;2
+20251231;276579;RCONHT52;668307;20260130;U.S. Government agency and sponsored agency obligations (exclude mortgage-backed securities);RCB;2
+20251231;276579;RCONHT53;638744;20260130;U.S. Government agency and sponsored agency obligations (exclude mortgage-backed securities);RCB;2
+20251231;276579;RCONHT58;0;20260130;Structured financial products;RCB;5b
+20251231;276579;RCONHT59;0;20260130;Structured financial products;RCB;5b
+20251231;276579;RCONHT60;348608;20260130;Structured financial products;RCB;5b
+20251231;276579;RCONHT61;297066;20260130;Structured financial products;RCB;5b
+20251231;276579;RCONHT62;0;20260130;Structured financial products;RCD;5a
+20251231;276579;RCONHT63;0;20260130;Loans secured by 1-4 family residential properties;RCD;6a1
+20251231;276579;RCONHT64;0;20260130;All other loans secured by real estate;RCD;6a2
+20251231;276579;RCONHT65;0;20260130;Loans to individuals for household, family, and other personal expenditures (i.e., consumer loans) (includes purchased paper);RCD;6c
+20251231;276579;RCONHT66;0;20260130;Loans secured by 1-4 family residential properties;RCD;M1a1
+20251231;276579;RCONHT67;0;20260130;All other loans secured by real estate;RCD;M1a2
+20251231;276579;RCONHT68;0;20260130;Loans to individuals for household, family, and other personal expenditures (i.e., consumer loans) (includes purchased paper);RCD;M1c
+20251231;276579;RCONHT72;0;20260130;Unused commitments for reverse mortgages outstanding that are held for investment in domestic offices (included in item 1.a. above);RCL;1a1
+20251231;276579;RCONHT80;0;20260130;Interest-only strips receivable (not in the form of a security);RCF;3
+20251231;276579;RCONHT81;284451;20260130;Retail originations during the quarter of 1-4 family residential mortgage loans for sale;RCP;1
+20251231;276579;RCONHT82;0;20260130;Wholesale originations and purchases during the quarter of 1-4 family residential mortgage loans for sale;RCP;2
+20251231;276579;RCONHT86;1254;20260130;Repurchases and indemnifications of 1-4 family residential mortgage loans during the quarter;RCP;6
+20251231;276579;RCONHT87;0;20260130;Secured by 1-4 family residential properties;RCQ;M3a1
+20251231;276579;RCONHT88;71304;20260130;All other loans secured by real estate;RCQ;M3a2
+20251231;276579;RCONHT89;0;20260130;Loans to individuals for household, family, and other personal expenditures (i.e., consumer loans) (includes purchased paper);RCQ;M3c
+20251231;276579;RCONHT91;0;20260130;Secured by 1-4 family residential properties;RCQ;M4a1
+20251231;276579;RCONHT92;71600;20260130;All other loans secured by real estate;RCQ;M4a2
+20251231;276579;RCONHT93;0;20260130;Loans to individuals for household, family, and other personal expenditures (i.e., consumer loans) (includes purchased paper);RCQ;M4c
+20251231;276579;RCONHU09;0;20260130;Maximum amount of credit exposure arising from recourse or other seller-provided credit enhancements provided to structures reported in item 1;RCS;2
+20251231;276579;RCONHU15;0;20260130;Maximum amount of credit exposure arising from recourse or other seller-provided credit enhancements provided to structures reported in item 1;RCS;2
+20251231;276579;RCONHU19;0;20260130;Total amount of ownership (or seller's) interest carried as securities or loans;RCS;6
+20251231;276579;RCONHU20;0;20260130;Securities not held for trading;RCV;1b
+20251231;276579;RCONHU21;0;20260130;Securities not held for trading;RCV;1b
+20251231;276579;RCONHU22;0;20260130;Loans and leases held for investment, net of allowance, and held for sale;RCV;1c
+20251231;276579;RCONHU23;0;20260130;Loans and leases held for investment, net of allowance, and held for sale;RCV;1c
+20251231;276579;RCONJ253;0;20260130;Investment management and investment advisory agency accounts;RCT;7
+20251231;276579;RCONJ254;0;20260130;Investment management and investment advisory agency accounts;RCT;7
+20251231;276579;RCONJ255;1315663;20260130;Foundation and endowment trust and agency accounts;RCT;8
+20251231;276579;RCONJ256;0;20260130;Foundation and endowment trust and agency accounts;RCT;8
+20251231;276579;RCONJ257;118;20260130;Foundation and endowment trust and agency accounts;RCT;8
+20251231;276579;RCONJ258;0;20260130;Foundation and endowment trust and agency accounts;RCT;8
+20251231;276579;RCONJ259;177869;20260130;Individual Retirement Accounts, Health Savings Accounts, and other similar accounts (included in items 5.c and 11);RCT;13
+20251231;276579;RCONJ260;1507;20260130;Individual Retirement Accounts, Health Savings Accounts, and other similar accounts (included in items 5.c and 11);RCT;13
+20251231;276579;RCONJ261;234;20260130;Individual Retirement Accounts, Health Savings Accounts, and other similar accounts (included in items 5.c and 11);RCT;13
+20251231;276579;RCONJ262;3;20260130;Individual Retirement Accounts, Health Savings Accounts, and other similar accounts (included in items 5.c and 11);RCT;13
+20251231;276579;RCONJ263;-20;20260130;Noninterest-bearing deposits;RCT;M1a
+20251231;276579;RCONJ264;0;20260130;Noninterest-bearing deposits;RCT;M1a
+20251231;276579;RCONJ265;1;20260130;Noninterest-bearing deposits;RCT;M1a
+20251231;276579;RCONJ266;42308;20260130;Interest-bearing deposits;RCT;M1b
+20251231;276579;RCONJ267;0;20260130;Interest-bearing deposits;RCT;M1b
+20251231;276579;RCONJ268;0;20260130;Interest-bearing deposits;RCT;M1b
+20251231;276579;RCONJ269;561098;20260130;U.S. Treasury and U.S. Government agency obligations;RCT;M1c
+20251231;276579;RCONJ270;1582;20260130;U.S. Treasury and U.S. Government agency obligations;RCT;M1c
+20251231;276579;RCONJ271;116197;20260130;U.S. Treasury and U.S. Government agency obligations;RCT;M1c
+20251231;276579;RCONJ272;929831;20260130;State, county, and municipal obligations;RCT;M1d
+20251231;276579;RCONJ273;0;20260130;State, county, and municipal obligations;RCT;M1d
+20251231;276579;RCONJ274;0;20260130;State, county, and municipal obligations;RCT;M1d
+20251231;276579;RCONJ275;746614;20260130;Money market mutual funds;RCT;M1e
+20251231;276579;RCONJ276;4056;20260130;Money market mutual funds;RCT;M1e
+20251231;276579;RCONJ277;34412;20260130;Money market mutual funds;RCT;M1e
+20251231;276579;RCONJ278;1401814;20260130;Equity mutual funds;RCT;M1f
+20251231;276579;RCONJ279;105256;20260130;Equity mutual funds;RCT;M1f
+20251231;276579;RCONJ280;590508;20260130;Equity mutual funds;RCT;M1f
+20251231;276579;RCONJ281;376162;20260130;Other mutual funds;RCT;M1g
+20251231;276579;RCONJ282;45533;20260130;Other mutual funds;RCT;M1g
+20251231;276579;RCONJ283;154885;20260130;Other mutual funds;RCT;M1g
+20251231;276579;RCONJ284;0;20260130;Common trust funds and collective investment funds;RCT;M1h
+20251231;276579;RCONJ285;0;20260130;Common trust funds and collective investment funds;RCT;M1h
+20251231;276579;RCONJ286;0;20260130;Common trust funds and collective investment funds;RCT;M1h
+20251231;276579;RCONJ287;199358;20260130;Other short-term obligations;RCT;M1i
+20251231;276579;RCONJ288;0;20260130;Other short-term obligations;RCT;M1i
+20251231;276579;RCONJ289;0;20260130;Other short-term obligations;RCT;M1i
+20251231;276579;RCONJ290;1041686;20260130;Other notes and bonds;RCT;M1j
+20251231;276579;RCONJ291;7640;20260130;Other notes and bonds;RCT;M1j
+20251231;276579;RCONJ292;111425;20260130;Other notes and bonds;RCT;M1j
+20251231;276579;RCONJ293;175773;20260130;Investments in unregistered funds and private equity investments;RCT;M1k
+20251231;276579;RCONJ294;3143;20260130;Investments in unregistered funds and private equity investments;RCT;M1k
+20251231;276579;RCONJ295;10620;20260130;Investments in unregistered funds and private equity investments;RCT;M1k
+20251231;276579;RCONJ296;889150;20260130;Other common and preferred stocks;RCT;M1l
+20251231;276579;RCONJ297;11024;20260130;Other common and preferred stocks;RCT;M1l
+20251231;276579;RCONJ298;297615;20260130;Other common and preferred stocks;RCT;M1l
+20251231;276579;RCONJ299;0;20260130;Real estate mortgages;RCT;M1m
+20251231;276579;RCONJ300;0;20260130;Real estate mortgages;RCT;M1m
+20251231;276579;RCONJ301;0;20260130;Real estate mortgages;RCT;M1m
+20251231;276579;RCONJ302;42085;20260130;Real estate;RCT;M1n
+20251231;276579;RCONJ303;0;20260130;Real estate;RCT;M1n
+20251231;276579;RCONJ304;0;20260130;Real estate;RCT;M1n
+20251231;276579;RCONJ305;50200;20260130;Miscellaneous assets;RCT;M1o
+20251231;276579;RCONJ306;0;20260130;Miscellaneous assets;RCT;M1o
+20251231;276579;RCONJ307;0;20260130;Miscellaneous assets;RCT;M1o
+20251231;276579;RCONJ308;6456059;20260130;Total managed assets held in fiduciary accounts (for each column, sum of Memorandum items 1.a through 1.o);RCT;M1p
+20251231;276579;RCONJ309;178234;20260130;Total managed assets held in fiduciary accounts (for each column, sum of Memorandum items 1.a through 1.o);RCT;M1p
+20251231;276579;RCONJ310;1315663;20260130;Total managed assets held in fiduciary accounts (for each column, sum of Memorandum items 1.a through 1.o);RCT;M1p
+20251231;276579;RCONJ311;0;20260130;Investments of managed fiduciary accounts in advised or sponsored mutual funds;RCT;M1q
+20251231;276579;RCONJ312;0;20260130;Investments of managed fiduciary accounts in advised or sponsored mutual funds;RCT;M1q
+20251231;276579;RCONJ313;0;20260130;Issues reported in Memorandum item 2.a that are in default;RCT;M2a1
+20251231;276579;RCONJ314;0;20260130;Issues reported in Memorandum item 2.a that are in default;RCT;M2a1
+20251231;276579;RCONJ451;479007;20260130;All other loans (exclude consumer loans);RCCI;9b2
+20251231;276579;RCONJ454;1997098;20260130;Loans to nondepository financial institutions;RCCI;9a
+20251231;276579;RCONJ455;1094893;20260130;Unused consumer credit card lines;RCL;1b1
+20251231;276579;RCONJ456;1212264;20260130;Other unused credit card lines;RCL;1b2
+20251231;276579;RCONJ457;10240722;20260130;Commercial and industrial loans;RCL;1e1
+20251231;276579;RCONJ459;2710097;20260130;All other unused commitments;RCL;1e4
+20251231;276579;RCONJ464;651814;20260130;Other loans;RCCI;9b
+20251231;276579;RCONJ473;5808492;20260130;Total time deposits of $100,000 through $250,000;RCE;M2c
+20251231;276579;RCONJ474;2665978;20260130;Total time deposits of more than $250,000;RCE;M2d
+20251231;276579;RCONJ981;0;20260130;Cash and balances due from depository institutions;RCV;1a
+20251231;276579;RCONJA21;9320882;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONJA22;114289;20260130;Equity securities with readily determinable fair values not held for trading;RC;2c
+20251231;276579;RCONJA29;0;20260130;Cost of equity securities with readily determinable fair values not held for trading (the fair value of which is reported in Schedule RC, item 2.c);RCM;4
+20251231;276579;RCONJA36;9320881;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCQ;1
+20251231;276579;RCONJF76;31264;20260130;All other intangible assets;RCM;2c
+20251231;276579;RCONJF77;0;20260130;Total assets of asset-backed commercial paper (ABCP) conduit VIEs;RCV;5
+20251231;276579;RCONJF78;0;20260130;Total liabilities of ABCP conduit VIEs;RCV;6
+20251231;276579;RCONJF84;0;20260130;Cash and balances due from depository institutions;RCV;1a
+20251231;276579;RCONJF85;0;20260130;Other borrowed money;RCV;2a
+20251231;276579;RCONJF86;0;20260130;Other liabilities;RCV;2b
+20251231;276579;RCONJF87;0;20260130;All other assets of consolidated VIEs (not included in items 1.a. through 1.e above);RCV;3
+20251231;276579;RCONJF88;0;20260130;All other liabilities of consolidated VIEs (not included in items 2.a and 2.b above);RCV;4
+20251231;276579;RCONJF89;0;20260130;Other real estate owned;RCV;1d
+20251231;276579;RCONJF90;0;20260130;Other assets;RCV;1e
+20251231;276579;RCONJF91;0;20260130;Other assets;RCV;1e
+20251231;276579;RCONJF92;0;20260130;Other borrowed money;RCV;2a
+20251231;276579;RCONJF93;0;20260130;Other liabilities;RCV;2b
+20251231;276579;RCONJH83;6751193;20260130;Total reciprocal deposits (as of the report date);RCE;M1g
+20251231;276579;RCONJJ03;0;20260130;Allowance for credit losses on other financial assets measured at amortized cost (not included in item 7, above);RIBII;M6
+20251231;276579;RCONJJ04;2943263;20260130;Construction loans;RIC;1a
+20251231;276579;RCONJJ05;11234077;20260130;Commercial real estate loans;RIC;1b
+20251231;276579;RCONJJ06;14411556;20260130;Residential real estate loans;RIC;1c
+20251231;276579;RCONJJ07;31422523;20260130;Commercial loans;RIC;2
+20251231;276579;RCONJJ08;420835;20260130;Credit cards;RIC;3
+20251231;276579;RCONJJ09;484358;20260130;Other consumer loans;RIC;4
+20251231;276579;RCONJJ11;60916612;20260130;Total (sum of items 1.a. through 5);RIC;6
+20251231;276579;RCONJJ12;64112;20260130;Construction loans;RIC;1a
+20251231;276579;RCONJJ13;128007;20260130;Commercial real estate loans;RIC;1b
+20251231;276579;RCONJJ14;82591;20260130;Residential real estate loans;RIC;1c
+20251231;276579;RCONJJ15;387609;20260130;Commercial loans;RIC;2
+20251231;276579;RCONJJ16;8385;20260130;Credit cards;RIC;3
+20251231;276579;RCONJJ17;7347;20260130;Other consumer loans;RIC;4
+20251231;276579;RCONJJ18;0;20260130;Unallocated, if any;RIC;5
+20251231;276579;RCONJJ19;678051;20260130;Total (sum of items 1.a. through 5);RIC;6
+20251231;276579;RCONJJ20;82;20260130;Securities issued by states and political subdivisions in the U.S.;RIC;7
+20251231;276579;RCONJJ21;10;20260130;Mortgage-backed securities (MBS) (including CMOs, REMICs, and stripped MBS);RIC;8
+20251231;276579;RCONJJ23;0;20260130;Asset-backed securities and structured financial products;RIC;9
+20251231;276579;RCONJJ24;0;20260130;Other debt securities;RIC;10
+20251231;276579;RCONJJ25;92;20260130;Total (sum of items 7 through 10);RIC;11
+20251231;276579;RCONJJ30;0;20260130;Loans and leases held for investment;RCRII;M4a
+20251231;276579;RCONJJ31;0;20260130;Held-to-maturity debt securities;RCRII;M4b
+20251231;276579;RCONJJ32;0;20260130;Other financial assets measured at amortized cost;RCRII;M4c
+20251231;276579;RCONJJ34;8867384;20260130;Held-to-maturity securities (from Schedule RC-B, column A);RC;2a
+20251231;276579;RCONK009;0;20260130;Other real estate owned;RCV;1d
+20251231;276579;RCONK030;0;20260130;All other assets of consolidated VIEs (not included in items 1.a. through 1.e above);RCV;3
+20251231;276579;RCONK033;0;20260130;All other liabilities of consolidated VIEs (not included in items 2.a and 2.b above);RCV;4
+20251231;276579;RCONK036;5760;20260130;Loans and leases reported in items 1 through 8 above that are wholly or partially guaranteed by the U.S. Government, excluding loans and leases covered by loss-sharing agreements with the FDIC:;RCN;11
+20251231;276579;RCONK037;0;20260130;Loans and leases reported in items 1 through 8 above that are wholly or partially guaranteed by the U.S. Government, excluding loans and leases covered by loss-sharing agreements with the FDIC:;RCN;11
+20251231;276579;RCONK038;17453;20260130;Loans and leases reported in items 1 through 8 above that are wholly or partially guaranteed by the U.S. Government, excluding loans and leases covered by loss-sharing agreements with the FDIC:;RCN;11
+20251231;276579;RCONK039;4622;20260130;Guaranteed portion of loans and leases included in item 11 above, excluding rebooked "GNMA loans";RCN;11a
+20251231;276579;RCONK040;0;20260130;Guaranteed portion of loans and leases included in item 11 above, excluding rebooked "GNMA loans";RCN;11a
+20251231;276579;RCONK041;13763;20260130;Guaranteed portion of loans and leases included in item 11 above, excluding rebooked "GNMA loans";RCN;11a
+20251231;276579;RCONK042;0;20260130;Rebooked "GNMA loans" that have been repurchased or are eligible for repurchase included in item 11 above;RCN;11b
+20251231;276579;RCONK043;0;20260130;Rebooked "GNMA loans" that have been repurchased or are eligible for repurchase included in item 11 above;RCN;11b
+20251231;276579;RCONK044;0;20260130;Rebooked "GNMA loans" that have been repurchased or are eligible for repurchase included in item 11 above;RCN;11b
+20251231;276579;RCONK098;0;20260130;Credit cards;RCCI;M1f4a
+20251231;276579;RCONK102;0;20260130;Portion of covered loans and leases reported in item 9 above that is protected by loss-sharing agreements with the FDIC;RCN;12
+20251231;276579;RCONK103;0;20260130;Portion of covered loans and leases reported in item 9 above that is protected by loss-sharing agreements with the FDIC;RCN;12
+20251231;276579;RCONK104;0;20260130;Portion of covered loans and leases reported in item 9 above that is protected by loss-sharing agreements with the FDIC;RCN;12
+20251231;276579;RCONK105;0;20260130;1-4 family residential construction loans;RCN;M1a1
+20251231;276579;RCONK106;0;20260130;1-4 family residential construction loans;RCN;M1a1
+20251231;276579;RCONK107;441;20260130;1-4 family residential construction loans;RCN;M1a1
+20251231;276579;RCONK108;0;20260130;Other construction loans and all land development and other land loans;RCN;M1a2
+20251231;276579;RCONK109;0;20260130;Other construction loans and all land development and other land loans;RCN;M1a2
+20251231;276579;RCONK110;0;20260130;Other construction loans and all land development and other land loans;RCN;M1a2
+20251231;276579;RCONK111;0;20260130;Secured by multifamily (5 or more) residential properties;RCN;M1c
+20251231;276579;RCONK112;0;20260130;Secured by multifamily (5 or more) residential properties;RCN;M1c
+20251231;276579;RCONK113;3;20260130;Secured by multifamily (5 or more) residential properties;RCN;M1c
+20251231;276579;RCONK114;0;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCN;M1d1
+20251231;276579;RCONK115;0;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCN;M1d1
+20251231;276579;RCONK116;1256;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCN;M1d1
+20251231;276579;RCONK117;0;20260130;Loans secured by other nonfarm nonresidential properties;RCN;M1d2
+20251231;276579;RCONK118;0;20260130;Loans secured by other nonfarm nonresidential properties;RCN;M1d2
+20251231;276579;RCONK119;24848;20260130;Loans secured by other nonfarm nonresidential properties;RCN;M1d2
+20251231;276579;RCONK120;1368;20260130;To U.S. addressees (domicile);RCN;M1e1
+20251231;276579;RCONK121;0;20260130;To U.S. addressees (domicile);RCN;M1e1
+20251231;276579;RCONK122;7433;20260130;To U.S. addressees (domicile);RCN;M1e1
+20251231;276579;RCONK123;0;20260130;To non-U.S. addressees (domicile);RCN;M1e2
+20251231;276579;RCONK124;0;20260130;To non-U.S. addressees (domicile);RCN;M1e2
+20251231;276579;RCONK125;0;20260130;To non-U.S. addressees (domicile);RCN;M1e2
+20251231;276579;RCONK126;13508;20260130;All other loans (include loans to individuals for household, family, and other personal expenditures);RCN;M1f
+20251231;276579;RCONK127;0;20260130;All other loans (include loans to individuals for household, family, and other personal expenditures);RCN;M1f
+20251231;276579;RCONK128;5603;20260130;All other loans (include loans to individuals for household, family, and other personal expenditures);RCN;M1f
+20251231;276579;RCONK130;0;20260130;Loans secured by farmland;RCN;M1f1
+20251231;276579;RCONK131;0;20260130;Loans secured by farmland;RCN;M1f1
+20251231;276579;RCONK132;0;20260130;Loans secured by farmland;RCN;M1f1
+20251231;276579;RCONK137;74556;20260130;Automobile loans;RCCI;6c
+20251231;276579;RCONK138;0;20260130;Loans to finance agricultural production and other loans to farmers included in Schedule RC-N, Memorandum item 1.f, above;RCN;M1f5
+20251231;276579;RCONK139;0;20260130;Loans to finance agricultural production and other loans to farmers included in Schedule RC-N, Memorandum item 1.f, above;RCN;M1f5
+20251231;276579;RCONK140;0;20260130;Loans to finance agricultural production and other loans to farmers included in Schedule RC-N, Memorandum item 1.f, above;RCN;M1f5
+20251231;276579;RCONK142;0;20260130;Issued or guaranteed by FNMA, FHLMC, or GNMA;RCB;4c1a
+20251231;276579;RCONK143;0;20260130;Issued or guaranteed by FNMA, FHLMC, or GNMA;RCB;4c1a
+20251231;276579;RCONK144;440111;20260130;Issued or guaranteed by FNMA, FHLMC, or GNMA;RCB;4c1a
+20251231;276579;RCONK145;362774;20260130;Issued or guaranteed by FNMA, FHLMC, or GNMA;RCB;4c1a
+20251231;276579;RCONK146;7196;20260130;Other pass-through securities;RCB;4c1b
+20251231;276579;RCONK147;6851;20260130;Other pass-through securities;RCB;4c1b
+20251231;276579;RCONK148;0;20260130;Other pass-through securities;RCB;4c1b
+20251231;276579;RCONK149;0;20260130;Other pass-through securities;RCB;4c1b
+20251231;276579;RCONK150;0;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4c2a
+20251231;276579;RCONK151;0;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4c2a
+20251231;276579;RCONK152;3313846;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4c2a
+20251231;276579;RCONK153;2674635;20260130;Issued or guaranteed by U.S. Government agencies or sponsored agencies;RCB;4c2a
+20251231;276579;RCONK154;0;20260130;All other commercial MBS;RCB;4c2b
+20251231;276579;RCONK155;0;20260130;All other commercial MBS;RCB;4c2b
+20251231;276579;RCONK156;0;20260130;All other commercial MBS;RCB;4c2b
+20251231;276579;RCONK157;0;20260130;All other commercial MBS;RCB;4c2b
+20251231;276579;RCONK158;0;20260130;1-4 family residential construction loans;RCCI;M1a1
+20251231;276579;RCONK159;26642;20260130;Other construction loans and all land development and other land loans;RCCI;M1a2
+20251231;276579;RCONK160;136192;20260130;Secured by multifamily (5 or more) residential properties;RCCI;M1c
+20251231;276579;RCONK161;23503;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RCCI;M1d1
+20251231;276579;RCONK162;253241;20260130;Loans secured by other nonfarm nonresidential properties;RCCI;M1d2
+20251231;276579;RCONK163;107284;20260130;To U.S. addressees (domicile);RCCI;M1e1
+20251231;276579;RCONK164;0;20260130;To non-U.S. addressees (domicile);RCCI;M1e2
+20251231;276579;RCONK165;33926;20260130;All other loans (include loans to individuals for household, family, and other personal expenditures);RCCI;M1f
+20251231;276579;RCONK166;0;20260130;Loans secured by farmland;RCCI;M1f1
+20251231;276579;RCONK168;0;20260130;Loans to finance agricultural production and other loans to farmers included in Schedule RC-C, part I, Memorandum item 1.f, above;RCCI;M1f5
+20251231;276579;RCONK192;0;20260130;Portion of covered other real estate owned that is protected by FDIC loss-sharing agreements (included in Schedule RC, item 7);RCM;13
+20251231;276579;RCONK193;0;20260130;Total assets of captive insurance subsidiaries;RCM;14a
+20251231;276579;RCONK194;0;20260130;Total assets of captive reinsurance subsidiaries;RCM;14b
+20251231;276579;RCONK197;0;20260130;Commercial MBS issued or guaranteed by U.S. Government agencies or sponsored agencies;RCD;4d
+20251231;276579;RCONK198;0;20260130;All other commercial MBS;RCD;4e
+20251231;276579;RCONK201;542024;20260130;General account life insurance assets;RCF;5a
+20251231;276579;RCONK202;31211;20260130;Separate account life insurance assets;RCF;5b
+20251231;276579;RCONK203;0;20260130;Automobile loans;RCCI;M1f4b
+20251231;276579;RCONK204;0;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RCCI;M1f4c
+20251231;276579;RCONK207;37944;20260130;Other consumer loans (includes single payment and installment loans other than automobile loans and all student loans);RCCI;6d
+20251231;276579;RCONK213;269;20260130;Automobile loans;RCN;5b
+20251231;276579;RCONK214;0;20260130;Automobile loans;RCN;5b
+20251231;276579;RCONK215;40;20260130;Automobile loans;RCN;5b
+20251231;276579;RCONK216;1893;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RCN;5c
+20251231;276579;RCONK217;149;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RCN;5c
+20251231;276579;RCONK218;1008;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RCN;5c
+20251231;276579;RCONK220;0;20260130;Brokered deposits of more than $250,000 with a remaining maturity of one year or less (included in Memorandum item 1.b above);RCE;M1d3
+20251231;276579;RCONK222;2622772;20260130;Time deposits of more than $250,000 with a REMAINING MATURITY of one year or less (included in Memorandum items 4.a.(1) and 4.a.(2) above);RCE;M4b
+20251231;276579;RCONK223;0;20260130;Estimated amount of deposits obtained through the use of deposit listing services that are not brokered deposits;RCE;M1f
+20251231;276579;RCONK256;107284;20260130;Commercial and industrial loans;RCCI;M1e
+20251231;276579;RCONK257;1368;20260130;Commercial and industrial loans;RCN;M1e
+20251231;276579;RCONK258;0;20260130;Commercial and industrial loans;RCN;M1e
+20251231;276579;RCONK259;7433;20260130;Commercial and industrial loans;RCN;M1e
+20251231;276579;RCONK270;0;20260130;Hybrid account life insurance assets;RCF;5c
+20251231;276579;RCONK274;0;20260130;Credit cards;RCN;M1f4a
+20251231;276579;RCONK275;0;20260130;Credit cards;RCN;M1f4a
+20251231;276579;RCONK276;0;20260130;Credit cards;RCN;M1f4a
+20251231;276579;RCONK277;0;20260130;Automobile loans;RCN;M1f4b
+20251231;276579;RCONK278;0;20260130;Automobile loans;RCN;M1f4b
+20251231;276579;RCONK279;0;20260130;Automobile loans;RCN;M1f4b
+20251231;276579;RCONK280;0;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RCN;M1f4c
+20251231;276579;RCONK281;0;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RCN;M1f4c
+20251231;276579;RCONK282;0;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RCN;M1f4c
+20251231;276579;RCONK652;90553472;20260130;Average consolidated total assets for the calendar quarter;RCO;4
+20251231;276579;RCONK653;1;20260130;Averaging method used (for daily averaging, enter 1: for weekly averaging, enter 2);RCO;4a
+20251231;276579;RCONK654;7913449;20260130;Average tangible equity for the calendar quarter;RCO;5
+20251231;276579;RCONK655;0;20260130;Holdings of long-term unsecured debt issued by other FDIC-insured depository institutions;RCO;6
+20251231;276579;RCONK656;false;20260130;Banker's bank certification:  Does the reporting institution meet both the statutory definition of a banker's bank and the business conduct test set forth in FDIC regulations?  If the answer to item 10 is "YES," complete items 10.a and 10.b.;RCO;10
+20251231;276579;RCONK659;true;20260130;Custodial bank certification:  Does the reporting institution meet the definition of a custodial bank set forth in FDIC regulations?  If the answer to item 11 is "YES," complete items 11.a and 11.b.;RCO;11
+20251231;276579;RCONK660;17804673;20260130;Custodial bank deduction;RCO;11a
+20251231;276579;RCONK661;462565;20260130;Custodial bank deduction limit;RCO;11b
+20251231;276579;RCONK663;;20260130;Special mention;RCO;M6a
+20251231;276579;RCONK664;;20260130;Substandard;RCO;M6b
+20251231;276579;RCONK665;;20260130;Doubtful;RCO;M6c
+20251231;276579;RCONK666;;20260130;Loss;RCO;M6d
+20251231;276579;RCONK669;0;20260130;Amount of other real estate owned recoverable from the U.S. government under guarantee or insurance provisions (excluding FDIC loss-sharing agreements);RCO;M11
+20251231;276579;RCONK676;3442295;20260130;Total unfunded commitments;RCO;M10a
+20251231;276579;RCONK677;916;20260130;Portion of unfunded commitments guaranteed or insured by the U.S. government (including the FDIC);RCO;M10b
+20251231;276579;RCONK678;2665977;20260130;Nonbrokered time deposits of more than $250,000 (included in Schedule RC-E, Memorandum item 2.d);RCO;M12
+20251231;276579;RCONL189;625;20260130;Portion of loan modifications to borrowers experiencing financial difficulty that are in compliance with their modified terms and are guaranteed or insured by the U.S. government (including the FDIC) (included in Schedule RC-C, Part I, Memorandum item 1);RCO;M16
+20251231;276579;RCONL191;;20260130;For representations and warranties made to U.S. government agencies and government-sponsored agencies;RCP;7a
+20251231;276579;RCONL192;;20260130;For representations and warranties made to other parties;RCP;7b
+20251231;276579;RCONLE75;115030;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit that have converted to non-revolving closed-end status (included in item 1.c.(1) above);RCCI;M16
+20251231;276579;RCONLG24;;20260130;Number of Section 4013 loans outstanding;RCCI;M17a
+20251231;276579;RCONLG25;;20260130;Outstanding balance of Section 4013 loans;RCCI;M17b
+20251231;276579;RCONLG26;145;20260130;Number of PPP loans outstanding;RCM;17a
+20251231;276579;RCONLG27;1266;20260130;Outstanding balance of PPP loans;RCM;17b
+20251231;276579;RCONLG28;0;20260130;Outstanding balance of PPP loans pledged to the PPPLF;RCM;17c
+20251231;276579;RCONLL57;0;20260130;Quarterly average amount of PPP loans pledged to the PPPLF and excluded from "Total assets for the leverage ratio" reported in Schedule RC-R, Part I, item 30;RCM;17e
+20251231;276579;RCONLL59;0;20260130;One year or less;RCM;17d1
+20251231;276579;RCONLL60;0;20260130;More than one year;RCM;17d2
+20251231;276579;RCONM288;540;20260130;Total representation and warranty reserves (sum of items 7.a and 7.b);RCP;7c
+20251231;276579;RCONM963;0;20260130;Non-agency residential mortgage-backed securities;RCO;M13h
+20251231;276579;RCONM964;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM965;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM966;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM967;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM968;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM969;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM970;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM971;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM972;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM973;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM974;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM975;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM976;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM977;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM978;;20260130;"Nontraditional 1-4 family residential mortgage loans" as defined for assessment purposes only in FDIC regulations;RCO;M18a
+20251231;276579;RCONM979;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM980;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM981;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM982;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM983;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM984;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM985;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM986;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM987;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM988;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM989;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM990;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM991;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM992;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM993;;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M18b
+20251231;276579;RCONM994;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONM995;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONM996;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONM997;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONM998;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONM999;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONMG95;0;20260130;Unallocated portfolio layer fair value hedge basis adjustments;RCB;7
+20251231;276579;RCONMM07;2664;20260130;Estimated number of international remittance transfers for which your institution applied the permanent exchange rate exception;RCM;16b2
+20251231;276579;RCONMQ52;9098;20260130;Estimated number of international remittance transfers for which your institution applied the permanent covered third-party fee exception;RCM;16b3
+20251231;276579;RCONMT87;0;20260130;Fully insured, affiliate sweep deposits;RCE;M1h1
+20251231;276579;RCONMT89;0;20260130;Not fully insured, affiliate sweep deposits;RCE;M1h2
+20251231;276579;RCONMT91;6442340;20260130;Fully insured, non-affiliate sweep deposits;RCE;M1h3
+20251231;276579;RCONMT93;0;20260130;Not fully insured, non-affiliate sweep deposits;RCE;M1h4
+20251231;276579;RCONMT95;6442340;20260130;Total sweep deposits that are not brokered deposits;RCE;M1i
+20251231;276579;RCONN001;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN002;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN003;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN004;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN005;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN006;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN007;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN008;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN009;;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties;RCO;M18c
+20251231;276579;RCONN010;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN011;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN012;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN013;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN014;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN015;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN016;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN017;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN018;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN019;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN020;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN021;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN022;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN023;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN024;;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M18d
+20251231;276579;RCONN025;;20260130;Nontraditional 1-4 family residential mortgage loans;RCO;M7a
+20251231;276579;RCONN026;;20260130;Securitizations of nontraditional 1-4 family residential mortgage loans;RCO;M7b
+20251231;276579;RCONN027;;20260130;Higher-risk consumer loans;RCO;M8a
+20251231;276579;RCONN028;;20260130;Securitizations of higher-risk consumer loans;RCO;M8b
+20251231;276579;RCONN029;;20260130;Higher-risk commercial and industrial loans and securities;RCO;M9a
+20251231;276579;RCONN030;;20260130;Securitizations of higher-risk commercial and industrial loans and securities;RCO;M9b
+20251231;276579;RCONN040;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN041;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN042;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN043;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN044;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN045;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN046;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN047;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN048;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN049;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN050;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN051;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN052;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN053;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN054;;20260130;Credit cards;RCO;M18e
+20251231;276579;RCONN055;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN056;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN057;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN058;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN059;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN060;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN061;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN062;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN063;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN064;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN065;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN066;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN067;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN068;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN069;;20260130;Automobile loans;RCO;M18f
+20251231;276579;RCONN070;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN071;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN072;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN073;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN074;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN075;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN076;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN077;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN078;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN079;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN080;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN081;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN082;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN083;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN084;;20260130;Student loans;RCO;M18g
+20251231;276579;RCONN085;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN086;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN087;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN088;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN089;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN090;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN091;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN092;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN093;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN094;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN095;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN096;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN097;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN098;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN099;;20260130;Other consumer loans and revolving credit plans other than credit cards;RCO;M18h
+20251231;276579;RCONN100;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN101;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN102;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN103;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN104;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN105;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN106;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN107;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN108;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN109;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN110;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN111;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN112;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN113;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN114;;20260130;Consumer leases;RCO;M18i
+20251231;276579;RCONN115;;20260130;Total;RCO;M18j
+20251231;276579;RCONN116;;20260130;Total;RCO;M18j
+20251231;276579;RCONN117;;20260130;Total;RCO;M18j
+20251231;276579;RCONN118;;20260130;Total;RCO;M18j
+20251231;276579;RCONN119;;20260130;Total;RCO;M18j
+20251231;276579;RCONN120;;20260130;Total;RCO;M18j
+20251231;276579;RCONN121;;20260130;Total;RCO;M18j
+20251231;276579;RCONN122;;20260130;Total;RCO;M18j
+20251231;276579;RCONN123;;20260130;Total;RCO;M18j
+20251231;276579;RCONN124;;20260130;Total;RCO;M18j
+20251231;276579;RCONN125;;20260130;Total;RCO;M18j
+20251231;276579;RCONN126;;20260130;Total;RCO;M18j
+20251231;276579;RCONN127;;20260130;Total;RCO;M18j
+20251231;276579;RCONN128;;20260130;Total;RCO;M18j
+20251231;276579;RCONN177;3158;20260130;Construction, land development, and other land loans secured by real estate;RCO;M13a
+20251231;276579;RCONN178;285109;20260130;Loans secured by multifamily residential and nonfarm nonresidential properties;RCO;M13b
+20251231;276579;RCONN179;12037;20260130;Closed-end loans secured by first liens on 1-4 family residential properties;RCO;M13c
+20251231;276579;RCONN180;68406;20260130;Closed-end loans secured by junior liens on 1-4 family residential properties and revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RCO;M13d
+20251231;276579;RCONN181;228979;20260130;Commercial and industrial loans;RCO;M13e
+20251231;276579;RCONN182;0;20260130;Credit card loans to individuals for household, family, and other personal expenditures;RCO;M13f
+20251231;276579;RCONN183;0;20260130;All other loans to individuals for household, family, and other personal expenditures;RCO;M13g
+20251231;276579;RCONN523;9248;20260130;Estimated number of international remittance transfers provided by your institution during the calendar year ending on the report date.;RCM;16a
+20251231;276579;RCONN524;249593;20260130;Estimated dollar value of international remittance transfers;RCM;16b1
+20251231;276579;RCONP752;true;20260130;Does your institution offer one or more consumer deposit account products, i.e., transaction account or nontransaction savings account deposit products intended primarily for individuals for personal, household, or family use?;RCE;M5
+20251231;276579;RCONP753;6794877;20260130;Total deposits in those noninterest-bearing transaction account deposit products intended primarily for individuals for personal, household, or family use;RCE;M6a
+20251231;276579;RCONP754;2778570;20260130;Total deposits in those interest-bearing transaction account deposit products intended primarily for individuals for personal, household, or family use;RCE;M6b
+20251231;276579;RCONP756;7864296;20260130;Total deposits in those MMDA deposit products intended primarily for individuals for personal, household, or family use;RCE;M7a1
+20251231;276579;RCONP757;6015217;20260130;Deposits in all other MMDAs of individuals, partnerships, and corporations;RCE;M7a2
+20251231;276579;RCONP758;3767461;20260130;Total deposits in those other savings deposit account deposit products intended primarily for individuals for personal, household, or family use;RCE;M7b1
+20251231;276579;RCONP759;537840;20260130;Deposits in all other savings deposit accounts of individuals, partnerships, and corporations;RCE;M7b2
+20251231;276579;RCONPR04;0;20260130;Reverse mortgages outstanding that are held for investment (included in Schedule RC-C, item 1.c, above);RCCI;M15a
+20251231;276579;RCONPR05;0;20260130;Estimated number of reverse mortgage loan referrals to other lenders during the year from whom compensation has been received for services performed in connection with the origination of the reverse mortgages;RCCI;M15b
+20251231;276579;RCONPR06;0;20260130;Principal amount of reverse mortgage originations that have been sold during the year;RCCI;M15c
+20251231;276579;RCONPU98;0;20260130;Guaranteed by U.S. Government agencies or sponsored agencies included in Schedule RC-B, item 5.b;RCB;M7
+20251231;276579;RCONPU99;0;20260130;Guaranteed by U.S. Government agencies or sponsored agencies included in Schedule RC-B, item 5.b;RCB;M7
+20251231;276579;RCONPV00;348608;20260130;Guaranteed by U.S. Government agencies or sponsored agencies included in Schedule RC-B, item 5.b;RCB;M7
+20251231;276579;RCONPV01;297066;20260130;Guaranteed by U.S. Government agencies or sponsored agencies included in Schedule RC-B, item 5.b;RCB;M7
+20251231;276579;RCONPV05;352260;20260130;Loans to mortgage credit intermediaries;RCCI;M10a
+20251231;276579;RCONPV06;968406;20260130;Loans to business credit intermediaries;RCCI;M10b
+20251231;276579;RCONPV07;121288;20260130;Loans to private equity funds;RCCI;M10c
+20251231;276579;RCONPV08;302512;20260130;Loans to consumer credit intermediaries;RCCI;M10d
+20251231;276579;RCONPV09;252632;20260130;Other loans to nondepository financial institutions;RCCI;M10e
+20251231;276579;RCONPV10;7458;20260130;Loans to depository financial institutions;RCL;1e2
+20251231;276579;RCONPV11;1701694;20260130;Loans to nondepository financial institutions;RCL;1e3
+20251231;276579;RCONPV12;217976;20260130;Loans to mortgage credit intermediaries;RCL;1e3a
+20251231;276579;RCONPV13;799225;20260130;Loans to business credit intermediaries;RCL;1e3b
+20251231;276579;RCONPV14;325435;20260130;Loans to private equity funds;RCL;1e3c
+20251231;276579;RCONPV15;100724;20260130;Loans to consumer credit intermediaries;RCL;1e3d
+20251231;276579;RCONPV16;258334;20260130;Other loans to nondepository financial institutions;RCL;1e3e
+20251231;276579;RCONPV23;0;20260130;Loans to nondepository financial institutions included in Schedule RC-N, item 7;RCN;M9
+20251231;276579;RCONPV24;0;20260130;Loans to nondepository financial institutions included in Schedule RC-N, item 7;RCN;M9
+20251231;276579;RCONPV25;9576;20260130;Loans to nondepository financial institutions included in Schedule RC-N, item 7;RCN;M9
+20251231;276579;RCONS396;3351;20260130;Cash and balances due from depository institutions;RCRII;1
+20251231;276579;RCONS397;586;20260130;Cash and balances due from depository institutions;RCRII;1
+20251231;276579;RCONS398;136;20260130;Cash and balances due from depository institutions;RCRII;1
+20251231;276579;RCONS399;-1591916;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCONS400;0;20260130;Held-to-maturity securities;RCRII;2a
+20251231;276579;RCONS402;-1124212;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONS403;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONS405;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONS406;0;20260130;Available-for-sale debt securities and equity securities with readily determinable fair values not held for trading;RCRII;2b
+20251231;276579;RCONS410;0;20260130;Federal funds sold;RCRII;3a
+20251231;276579;RCONS411;0;20260130;Federal funds sold;RCRII;3a
+20251231;276579;RCONS413;113506;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONS414;0;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONS415;1718;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONS416;110604;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONS417;1184;20260130;Residential mortgage exposures;RCRII;4a
+20251231;276579;RCONS419;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONS420;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONS421;0;20260130;High volatility commercial real estate exposures;RCRII;4b
+20251231;276579;RCONS423;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONS424;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONS425;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONS426;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONS427;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONS428;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONS429;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;4c
+20251231;276579;RCONS431;87937;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONS432;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONS433;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONS434;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONS435;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONS436;87937;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONS437;0;20260130;All other exposures;RCRII;4d
+20251231;276579;RCONS439;15471565;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONS440;0;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONS441;78708;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONS442;12518618;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONS443;2874239;20260130;Residential mortgage exposures;RCRII;5a
+20251231;276579;RCONS445;7509;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONS446;0;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONS447;7509;20260130;High volatility commercial real estate exposures;RCRII;5b
+20251231;276579;RCONS449;203891;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONS450;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONS451;2;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONS452;12303;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONS453;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONS454;0;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONS455;191586;20260130;Exposures past due 90 days or more or on nonaccrual;RCRII;5c
+20251231;276579;RCONS457;45233647;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONS458;0;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONS459;116793;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONS460;2237906;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONS461;907044;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONS462;41956118;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONS463;15786;20260130;All other exposures;RCRII;5d
+20251231;276579;RCONS466;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONS467;0;20260130;Trading assets;RCRII;7
+20251231;276579;RCONS469;2085063;20260130;All other assets;RCRII;8
+20251231;276579;RCONS470;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONS471;0;20260130;All other assets;RCRII;8
+20251231;276579;RCONS475;0;20260130;Held-to-maturity securities;RCRII;9a
+20251231;276579;RCONS476;0;20260130;Held-to-maturity securities;RCRII;9a
+20251231;276579;RCONS477;0;20260130;Held-to-maturity securities;RCRII;9a
+20251231;276579;RCONS478;0;20260130;Held-to-maturity securities;RCRII;9a
+20251231;276579;RCONS479;0;20260130;Held-to-maturity securities;RCRII;9a
+20251231;276579;RCONS480;0;20260130;Available-for-sale securities;RCRII;9b
+20251231;276579;RCONS481;0;20260130;Available-for-sale securities;RCRII;9b
+20251231;276579;RCONS482;0;20260130;Available-for-sale securities;RCRII;9b
+20251231;276579;RCONS483;0;20260130;Available-for-sale securities;RCRII;9b
+20251231;276579;RCONS484;0;20260130;Available-for-sale securities;RCRII;9b
+20251231;276579;RCONS485;0;20260130;Trading assets;RCRII;9c
+20251231;276579;RCONS486;0;20260130;Trading assets;RCRII;9c
+20251231;276579;RCONS487;0;20260130;Trading assets;RCRII;9c
+20251231;276579;RCONS488;0;20260130;Trading assets;RCRII;9c
+20251231;276579;RCONS489;0;20260130;Trading assets;RCRII;9c
+20251231;276579;RCONS490;0;20260130;All other on-balance sheet securitization exposures;RCRII;9d
+20251231;276579;RCONS491;0;20260130;All other on-balance sheet securitization exposures;RCRII;9d
+20251231;276579;RCONS492;0;20260130;All other on-balance sheet securitization exposures;RCRII;9d
+20251231;276579;RCONS493;0;20260130;All other on-balance sheet securitization exposures;RCRII;9d
+20251231;276579;RCONS494;0;20260130;All other on-balance sheet securitization exposures;RCRII;9d
+20251231;276579;RCONS495;0;20260130;Off-balance sheet securitization exposures;RCRII;10
+20251231;276579;RCONS496;0;20260130;Off-balance sheet securitization exposures;RCRII;10
+20251231;276579;RCONS497;0;20260130;Off-balance sheet securitization exposures;RCRII;10
+20251231;276579;RCONS498;0;20260130;Off-balance sheet securitization exposures;RCRII;10
+20251231;276579;RCONS499;0;20260130;Off-balance sheet securitization exposures;RCRII;10
+20251231;276579;RCONS500;87215;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONS503;215017;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONS504;23678;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONS505;0;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONS506;0;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONS507;0;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONS510;0;20260130;Total balance sheet assets;RCRII;11
+20251231;276579;RCONS511;0;20260130;Financial standby letters of credit;RCRII;12
+20251231;276579;RCONS512;0;20260130;Performance standby letters of credit and transaction-related contingent items;RCRII;13
+20251231;276579;RCONS513;0;20260130;Commercial and similar letters of credit with an original maturity of one year or less;RCRII;14
+20251231;276579;RCONS514;0;20260130;Retained recourse on small business obligations sold with recourse;RCRII;15
+20251231;276579;RCONS515;1885572;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS516;1885572;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS517;1885572;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS518;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS519;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS520;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS521;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS522;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS523;0;20260130;Repo-style transactions;RCRII;16
+20251231;276579;RCONS524;0;20260130;All other off-balance sheet liabilities;RCRII;17
+20251231;276579;RCONS525;1635459;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONS526;327092;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONS527;5594;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONS528;878;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONS529;52;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONS530;320512;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONS531;55;20260130;Original maturity of one year or less;RCRII;18a
+20251231;276579;RCONS539;15328;20260130;Original maturity exceeding one year;RCRII;18b
+20251231;276579;RCONS540;11193426;20260130;Unconditionally cancelable commitments;RCRII;19
+20251231;276579;RCONS541;0;20260130;Unconditionally cancelable commitments;RCRII;19
+20251231;276579;RCONS542;750198;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONS543;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONS544;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONS545;534075;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONS546;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONS547;216123;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONS548;0;20260130;Over-the-counter derivatives;RCRII;20
+20251231;276579;RCONS549;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS550;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS551;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS552;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS554;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS555;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS556;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS557;0;20260130;Centrally cleared derivatives;RCRII;21
+20251231;276579;RCONS558;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS559;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS560;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS561;230400;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS562;23678;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS563;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS564;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS565;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS566;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS567;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS568;0;20260130;Total assets, derivatives, off-balance sheet items, and other items subject to risk weighting by risk-weight category (for each of columns C through P, sum of items 11 through 22: for column Q, sum of items 10 through 22);RCRII;23
+20251231;276579;RCONS569;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS570;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS571;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS572;345600;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS573;59195;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS574;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS575;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS576;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS577;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS578;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS579;0;20260130;Risk-weighted assets by risk-weight category (for each column, item 23 multiplied by item 24);RCRII;25
+20251231;276579;RCONS580;69142316;20260130;Risk-weighted assets base for purposes of calculating the adjusted allowances for credit losses (AACL) 1.25 percent threshold;RCRII;26
+20251231;276579;RCONS581;0;20260130;Standardized market-risk weighted assets (applicable only to banks that are covered by the market risk capital rule);RCRII;27
+20251231;276579;RCONS582;2605338;20260130;Interest rate;RCRII;M2a
+20251231;276579;RCONS583;10177907;20260130;Interest rate;RCRII;M2a
+20251231;276579;RCONS584;7842372;20260130;Interest rate;RCRII;M2a
+20251231;276579;RCONS585;252847;20260130;Foreign exchange rate and gold;RCRII;M2b
+20251231;276579;RCONS586;0;20260130;Foreign exchange rate and gold;RCRII;M2b
+20251231;276579;RCONS587;0;20260130;Foreign exchange rate and gold;RCRII;M2b
+20251231;276579;RCONS588;25007;20260130;Credit (investment grade reference asset);RCRII;M2c
+20251231;276579;RCONS589;170781;20260130;Credit (investment grade reference asset);RCRII;M2c
+20251231;276579;RCONS590;17515;20260130;Credit (investment grade reference asset);RCRII;M2c
+20251231;276579;RCONS591;189230;20260130;Credit (non-investment grade reference asset);RCRII;M2d
+20251231;276579;RCONS592;703481;20260130;Credit (non-investment grade reference asset);RCRII;M2d
+20251231;276579;RCONS593;186967;20260130;Credit (non-investment grade reference asset);RCRII;M2d
+20251231;276579;RCONS594;0;20260130;Equity;RCRII;M2e
+20251231;276579;RCONS595;0;20260130;Equity;RCRII;M2e
+20251231;276579;RCONS596;0;20260130;Equity;RCRII;M2e
+20251231;276579;RCONS597;0;20260130;Precious metals (except gold);RCRII;M2f
+20251231;276579;RCONS598;0;20260130;Precious metals (except gold);RCRII;M2f
+20251231;276579;RCONS599;0;20260130;Precious metals (except gold);RCRII;M2f
+20251231;276579;RCONS600;276652;20260130;Other;RCRII;M2g
+20251231;276579;RCONS601;611474;20260130;Other;RCRII;M2g
+20251231;276579;RCONS602;0;20260130;Other;RCRII;M2g
+20251231;276579;RCONS603;17414851;20260130;Interest rate;RCRII;M3a
+20251231;276579;RCONS604;0;20260130;Interest rate;RCRII;M3a
+20251231;276579;RCONS605;0;20260130;Interest rate;RCRII;M3a
+20251231;276579;RCONS606;0;20260130;Foreign exchange rate and gold;RCRII;M3b
+20251231;276579;RCONS607;0;20260130;Foreign exchange rate and gold;RCRII;M3b
+20251231;276579;RCONS608;0;20260130;Foreign exchange rate and gold;RCRII;M3b
+20251231;276579;RCONS609;0;20260130;Credit (investment grade reference asset);RCRII;M3c
+20251231;276579;RCONS610;0;20260130;Credit (investment grade reference asset);RCRII;M3c
+20251231;276579;RCONS611;0;20260130;Credit (investment grade reference asset);RCRII;M3c
+20251231;276579;RCONS612;0;20260130;Credit (non-investment grade reference asset);RCRII;M3d
+20251231;276579;RCONS613;0;20260130;Credit (non-investment grade reference asset);RCRII;M3d
+20251231;276579;RCONS614;0;20260130;Credit (non-investment grade reference asset);RCRII;M3d
+20251231;276579;RCONS615;0;20260130;Equity;RCRII;M3e
+20251231;276579;RCONS616;0;20260130;Equity;RCRII;M3e
+20251231;276579;RCONS617;0;20260130;Equity;RCRII;M3e
+20251231;276579;RCONS618;0;20260130;Precious metals (except gold);RCRII;M3f
+20251231;276579;RCONS619;0;20260130;Precious metals (except gold);RCRII;M3f
+20251231;276579;RCONS620;0;20260130;Precious metals (except gold);RCRII;M3f
+20251231;276579;RCONS621;0;20260130;Other;RCRII;M3g
+20251231;276579;RCONS622;0;20260130;Other;RCRII;M3g
+20251231;276579;RCONS623;0;20260130;Other;RCRII;M3g
+20251231;276579;RIAD0093;366955;20260130;Savings deposits (includes MMDAs);RI;2a2a
+20251231;276579;RIAD3123;678050;20260130;Balance end of current period (sum of items 1, 2, 5, and 6, less items 3 and 4) (column A must equal Schedule RC, item 4.c);RIBII;7
+20251231;276579;RIAD3196;0;20260130;Realized gains (losses) on available-for-sale debt securities;RI;6b
+20251231;276579;RIAD3210;7179703;20260130;Total bank equity capital end of current period (sum of items 3 through 11) (must equal Schedule RC, item 27.a);RIA;12
+20251231;276579;RIAD3217;6123654;20260130;Total bank equity capital most recently reported for the December 31, 2024, Reports of Condition and Income (i.e., after adjustments from amended Reports of Income);RIA;1
+20251231;276579;RIAD3521;0;20260130;Realized gains (losses) on held-to-maturity securities;RI;6a
+20251231;276579;RIAD3584;0;20260130;Secured by farmland;RIBI;1b
+20251231;276579;RIAD3585;664;20260130;Secured by farmland;RIBI;1b
+20251231;276579;RIAD3588;0;20260130;Secured by multifamily (5 or more) residential properties;RIBI;1d
+20251231;276579;RIAD3589;11;20260130;Secured by multifamily (5 or more) residential properties;RIBI;1d
+20251231;276579;RIAD4010;3481676;20260130;Total interest and fee income on loans (sum of items 1.a.(1)(a) through 1.a.(5));RI;1a6
+20251231;276579;RIAD4012;908725;20260130;Commercial and industrial loans;RI;1a2
+20251231;276579;RIAD4020;113656;20260130;Interest income on federal funds sold and securities purchased under agreements to resell;RI;1f
+20251231;276579;RIAD4024;11974;20260130;Interest and fee income on loans to finance agricultural production and other loans to farmers (included in Schedule RI, item 1.a.(5));RI;M6
+20251231;276579;RIAD4058;370625;20260130;All other loans;RI;1a5
+20251231;276579;RIAD4060;53491;20260130;All other securities (includes securities issued by states and political subdivisions in the U.S.);RI;1d3
+20251231;276579;RIAD4065;18944;20260130;Income from lease financing receivables;RI;1b
+20251231;276579;RIAD4070;65099;20260130;Total gross fiduciary and related services income (sum of items 14 through 21) (must equal Schedule RI, item 5.a);RCT;22
+20251231;276579;RIAD4073;1557025;20260130;Total interest expense (sum of items 2.a through 2.d);RI;2e
+20251231;276579;RIAD4074;2646175;20260130;Net interest income (item 1.h minus 2.e);RI;3
+20251231;276579;RIAD4079;740056;20260130;Total noninterest income (sum of items 5.a through 5.l);RI;5m
+20251231;276579;RIAD4080;211097;20260130;Service charges on deposit accounts;RI;5b
+20251231;276579;RIAD4092;589331;20260130;Other noninterest expense;RI;7d
+20251231;276579;RIAD4093;2139987;20260130;Total noninterest expense (sum of items 7.a through 7.d);RI;7e
+20251231;276579;RIAD4107;4203200;20260130;Total interest income (sum of items 1.a.(6) through 1.g);RI;1h
+20251231;276579;RIAD4115;72983;20260130;Interest income on balances due from depository institutions;RI;1c
+20251231;276579;RIAD4135;1350114;20260130;Salaries and employee benefits;RI;7a
+20251231;276579;RIAD4146;;20260130;FDIC deposit insurance assessments;RIE;2g
+20251231;276579;RIAD4150;9195;20260130;Number of full-time equivalent employees at end of current period (round to nearest whole number);RI;M5
+20251231;276579;RIAD4180;47767;20260130;Expense of federal funds purchased and securities sold under agreements to repurchase;RI;2b
+20251231;276579;RIAD4185;191369;20260130;Interest on trading liabilities and other borrowed money;RI;2c
+20251231;276579;RIAD4200;51336;20260130;Interest on subordinated notes and debentures;RI;2d
+20251231;276579;RIAD4217;191742;20260130;Expenses of premises and fixed assets (net of rental income) (excluding salaries and employee benefits and mortgage interest);RI;7b
+20251231;276579;RIAD4230;71102;20260130;Provisions for credit losses;RIBII;5
+20251231;276579;RIAD4266;287;20260130;Lease financing receivables;RIBI;8
+20251231;276579;RIAD4267;13;20260130;Lease financing receivables;RIBI;8
+20251231;276579;RIAD4300;898702;20260130;Income (loss) before discontinued operations (item 8.c minus item 9);RI;10
+20251231;276579;RIAD4301;1174448;20260130;Income (loss) before applicable income taxes and discontinued operations (sum of items 8.a and 8.b);RI;8c
+20251231;276579;RIAD4302;275746;20260130;Applicable income taxes (on item 8.c);RI;9
+20251231;276579;RIAD4313;143805;20260130;Income on tax-exempt loans and leases to states and political subdivisions in the U.S. (included in Schedule RI, items 1.a and 1.b);RI;M3
+20251231;276579;RIAD4340;898702;20260130;Net income (loss) attributable to bank (must equal Schedule RI, item 14);RIA;4
+20251231;276579;RIAD4356;0;20260130;Changes incident to business combinations, net;RIA;7
+20251231;276579;RIAD4415;0;20260130;Other transactions with stockholders (including a parent holding company) (not included in items 5, 6, 8, or 9 above);RIA;11
+20251231;276579;RIAD4435;730535;20260130;Loans secured by 1-4 family residential properties;RI;1a1a
+20251231;276579;RIAD4436;1421255;20260130;All other loans secured by real estate;RI;1a1b
+20251231;276579;RIAD4460;263055;20260130;LESS: Cash dividends declared on common stock;RIA;9
+20251231;276579;RIAD4461;53927;20260130;Amount of component;RIE;1h2
+20251231;276579;RIAD4462;28663;20260130;Amount of component;RIE;1i2
+20251231;276579;RIAD4463;38893;20260130;Amount of component;RIE;1j2
+20251231;276579;RIAD4464;215665;20260130;Amount of component;RIE;2n2
+20251231;276579;RIAD4470;3367;20260130;LESS: Cash dividends declared on preferred stock;RIA;8
+20251231;276579;RIAD4498;0;20260130;Amount of component;RIE;5a2
+20251231;276579;RIAD4499;0;20260130;Amount of component;RIE;5b2
+20251231;276579;RIAD4507;23265;20260130;Income on tax-exempt securities issued by states and political subdivisions in the U.S. (included in Schedule RI, item 1.d.(3));RI;M4
+20251231;276579;RIAD4508;491308;20260130;Transaction accounts (interest-bearing demand deposits, NOW accounts, ATS accounts, and telephone and preauthorized transfer accounts);RI;2a1
+20251231;276579;RIAD4513;49165;20260130;Interest expense incurred to carry tax-exempt securities, loans, and leases acquired after August 7, 1986, that is not deductible for federal income tax purposes;RI;M1
+20251231;276579;RIAD4518;24892;20260130;Other interest income;RI;1g
+20251231;276579;RIAD4521;0;20260130;Amount of component;RIE;6b2
+20251231;276579;RIAD4522;0;20260130;Amount of component;RIE;6c2
+20251231;276579;RIAD4605;32784;20260130;Recoveries (column A must equal Part I, item 9, column B, above);RIBII;2
+20251231;276579;RIAD4608;20321;20260130;Commercial and industrial loans;RIBI;4
+20251231;276579;RIAD4618;0;20260130;Commercial and industrial loans to non-U.S. addressees (domicile) (included in Schedule RI-B, part I, item 4, above);RIBI;M2c
+20251231;276579;RIAD4628;1499;20260130;All other loans;RIBI;7
+20251231;276579;RIAD4635;121803;20260130;Total (sum of items 1 through 8);RIBI;9
+20251231;276579;RIAD4638;42070;20260130;Commercial and industrial loans;RIBI;4
+20251231;276579;RIAD4644;60695;20260130;All other loans;RIBI;7
+20251231;276579;RIAD4646;0;20260130;Commercial and industrial loans to non-U.S. addressees (domicile) (included in Schedule RI-B, part I, item 4, above);RIBI;M2c
+20251231;276579;RIAD4652;0;20260130;Loans secured by real estate to non-U.S. addressees (domicile) (included in Schedule RI-B, part I, item 1, above);RIBI;M2a
+20251231;276579;RIAD4655;160;20260130;Loans to finance agricultural production and other loans to farmers (included in Schedule RI-B, part I, item 7, above);RIBI;M3
+20251231;276579;RIAD4662;0;20260130;Loans secured by real estate to non-U.S. addressees (domicile) (included in Schedule RI-B, part I, item 1, above);RIBI;M2a
+20251231;276579;RIAD4665;860;20260130;Loans to finance agricultural production and other loans to farmers (included in Schedule RI-B, part I, item 7, above);RIBI;M3
+20251231;276579;RIAD4769;false;20260130;Comments?;RIE;7a
+20251231;276579;RIAD5409;0;20260130;Loans to finance commercial real estate, construction, and land development activities (not secured by real estate) included in Schedule RI-B, part I, items 4 and 7, above;RIBI;M1
+20251231;276579;RIAD5410;2;20260130;Loans to finance commercial real estate, construction, and land development activities (not secured by real estate) included in Schedule RI-B, part I, items 4 and 7, above;RIBI;M1
+20251231;276579;RIAD5411;1228;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RIBI;1c1
+20251231;276579;RIAD5412;719;20260130;Revolving, open-end loans secured by 1-4 family residential properties and extended under lines of credit;RIBI;1c1
+20251231;276579;RIAD5415;2474;20260130;Net gains (losses) on sales of other real estate owned;RI;5j
+20251231;276579;RIAD5416;23559;20260130;Net gains (losses) on sales of loans and leases;RI;5i
+20251231;276579;RIAD5523;0;20260130;LESS:  Write-downs arising from transfers of financial assets;RIBII;4
+20251231;276579;RIAD8431;25205;20260130;Income from the sale and servicing of mutual funds and annuities (included in Schedule RI, item 8);RI;M2
+20251231;276579;RIAD9106;00000000;20260130;If the reporting institution has applied pushdown accounting this calendar year, report the date of the institution's acquisition (see instructions);RI;M7
+20251231;276579;RIADA220;2937;20260130;Trading revenue;RI;5c
+20251231;276579;RIADA251;0;20260130;Credit losses on derivatives (see instructions);RI;M10
+20251231;276579;RIADA479;30796;20260130;Corporate trust and agency accounts;RCT;16
+20251231;276579;RIADA480;0;20260130;Other fiduciary accounts;RCT;19
+20251231;276579;RIADA488;2273;20260130;Less:  Net losses from fiduciary and related services;RCT;24
+20251231;276579;RIADA491;40464;20260130;Net fiduciary and related services income;RCT;26
+20251231;276579;RIADA530;false;20260130;Does the reporting bank have a Subchapter S election in effect for federal income tax purposes for the current tax year?;RI;M11
+20251231;276579;RIADB485;15592;20260130;Credit cards;RI;1a3a
+20251231;276579;RIADB486;34944;20260130;Other (includes revolving credit plans other than credit cards, automobile loans, and other consumer loans);RI;1a3b
+20251231;276579;RIADB488;91740;20260130;U.S. Treasury securities and U.S. Government agency obligations (excluding mortgage-backed securities);RI;1d1
+20251231;276579;RIADB489;345818;20260130;Mortgage-backed securities;RI;1d2
+20251231;276579;RIADB491;47011;20260130;Venture capital revenue;RI;5e
+20251231;276579;RIADB492;6805;20260130;Net servicing fees;RI;5f
+20251231;276579;RIADB493;0;20260130;Net securitization income;RI;5g
+20251231;276579;RIADB496;9201;20260130;Net gains (losses) on sales of other assets;RI;5k
+20251231;276579;RIADB497;304738;20260130;Other noninterest income;RI;5l
+20251231;276579;RIADB507;0;20260130;Cumulative effect of changes in accounting principles and corrections of material accounting errors;RIA;2
+20251231;276579;RIADB508;6123654;20260130;Balance end of previous calendar year as restated (sum of items 1 and 2);RIA;3
+20251231;276579;RIADB509;-15031;20260130;Sale, conversion, acquisition, or retirement of capital stock, net (excluding treasury stock transactions);RIA;5
+20251231;276579;RIADB510;0;20260130;Treasury stock transactions, net;RIA;6
+20251231;276579;RIADB511;438800;20260130;Other comprehensive income;RIA;10
+20251231;276579;RIADB514;5487;20260130;Credit cards;RIBI;5a
+20251231;276579;RIADB515;1123;20260130;Credit cards;RIBI;5a
+20251231;276579;RIADB522;695967;20260130;Balance most recently reported for the December 31, 2024, Reports of Condition and Income (i.e., after adjustments from amended Reports of Income);RIBII;1
+20251231;276579;RIADB526;0;20260130;Amount of component;RIE;4a2
+20251231;276579;RIADB527;0;20260130;Amount of component;RIE;4b2
+20251231;276579;RIADB747;0;20260130;Charge-offs;RCS;5a
+20251231;276579;RIADB753;0;20260130;Charge-offs;RCS;5a
+20251231;276579;RIADB754;0;20260130;Recoveries;RCS;5b
+20251231;276579;RIADB760;0;20260130;Recoveries;RCS;5b
+20251231;276579;RIADB904;4161;20260130;Personal trust and agency accounts;RCT;14
+20251231;276579;RIADB905;0;20260130;Employee benefit - defined contribution;RCT;15a
+20251231;276579;RIADB906;0;20260130;Employee benefit - defined benefit;RCT;15b
+20251231;276579;RIADB907;1431;20260130;Other employee benefit and retirement-related accounts;RCT;15c
+20251231;276579;RIADB909;2569;20260130;Custody and safekeeping accounts;RCT;20
+20251231;276579;RIADB910;0;20260130;Other fiduciary and related services income;RCT;21
+20251231;276579;RIADB911;13281;20260130;Plus:  Intracompany income credits for fiduciary and related services;RCT;25
+20251231;276579;RIADB947;1;20260130;Personal trust and agency accounts;RCT;M4a
+20251231;276579;RIADB948;0;20260130;Personal trust and agency accounts;RCT;M4a
+20251231;276579;RIADB949;0;20260130;Personal trust and agency accounts;RCT;M4a
+20251231;276579;RIADB950;0;20260130;Employee benefit and retirement-related trust and agency accounts;RCT;M4b
+20251231;276579;RIADB951;0;20260130;Employee benefit and retirement-related trust and agency accounts;RCT;M4b
+20251231;276579;RIADB952;0;20260130;Employee benefit and retirement-related trust and agency accounts;RCT;M4b
+20251231;276579;RIADB953;13;20260130;Investment management agency accounts;RCT;M4c
+20251231;276579;RIADB954;1;20260130;Investment management agency accounts;RCT;M4c
+20251231;276579;RIADB955;0;20260130;Investment management agency accounts;RCT;M4c
+20251231;276579;RIADB956;0;20260130;Other fiduciary accounts and related services;RCT;M4d
+20251231;276579;RIADB957;2318;20260130;Other fiduciary accounts and related services;RCT;M4d
+20251231;276579;RIADB958;60;20260130;Other fiduciary accounts and related services;RCT;M4d
+20251231;276579;RIADB959;14;20260130;Total fiduciary settlements, surcharges, and other losses (sum of Memorandum items 4.a through 4.d) (sum of columns A and B minus column C must equal Schedule RC-T, item 24);RCT;M4e
+20251231;276579;RIADB960;2319;20260130;Total fiduciary settlements, surcharges, and other losses (sum of Memorandum items 4.a through 4.d) (sum of columns A and B minus column C must equal Schedule RC-T, item 24);RCT;M4e
+20251231;276579;RIADB961;60;20260130;Total fiduciary settlements, surcharges, and other losses (sum of Memorandum items 4.a through 4.d) (sum of columns A and B minus column C must equal Schedule RC-T, item 24);RCT;M4e
+20251231;276579;RIADC058;35643;20260130;Less:  Expenses;RCT;23
+20251231;276579;RIADC079;121803;20260130;LESS:  Charge-offs (column A must equal Part I, item 9, column A, above less Schedule RI-B, Part II, item 4, column A);RIBII;3
+20251231;276579;RIADC216;0;20260130;Goodwill impairment losses;RI;7c1
+20251231;276579;RIADC217;1737;20260130;Secured by first liens;RIBI;1c2a
+20251231;276579;RIADC218;119;20260130;Secured by junior liens;RIBI;1c2b
+20251231;276579;RIADC232;8800;20260130;Amortization expense and impairment losses for other intangible assets;RI;7c2
+20251231;276579;RIADC233;0;20260130;Adjustments (see instructions for this schedule);RIBII;6
+20251231;276579;RIADC234;3260;20260130;Secured by first liens;RIBI;1c2a
+20251231;276579;RIADC235;15;20260130;Secured by junior liens;RIBI;1c2b
+20251231;276579;RIADC386;0;20260130;Underwriting income from insurance and reinsurance activities;RI;5d4
+20251231;276579;RIADC387;2813;20260130;Income from other insurance activities;RI;5d5
+20251231;276579;RIADC886;26272;20260130;Fees and commissions from securities brokerage;RI;5d1
+20251231;276579;RIADC887;1057;20260130;Fees and commissions from annuity sales;RI;5d3
+20251231;276579;RIADC888;36993;20260130;Investment banking, advisory, and underwriting fees and commissions;RI;5d2
+20251231;276579;RIADC889;0;20260130;Net gains (losses) on credit derivatives held for trading;RI;M9a
+20251231;276579;RIADC890;-497;20260130;Net gains (losses) on credit derivatives held for purposes other than trading;RI;M9b
+20251231;276579;RIADC891;0;20260130;1-4 family residential construction loans;RIBI;1a1
+20251231;276579;RIADC892;236;20260130;1-4 family residential construction loans;RIBI;1a1
+20251231;276579;RIADC893;1;20260130;Other construction loans and all land development and other land loans;RIBI;1a2
+20251231;276579;RIADC894;737;20260130;Other construction loans and all land development and other land loans;RIBI;1a2
+20251231;276579;RIADC895;1670;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RIBI;1e1
+20251231;276579;RIADC896;1573;20260130;Loans secured by owner-occupied nonfarm nonresidential properties;RIBI;1e1
+20251231;276579;RIADC897;3507;20260130;Loans secured by other nonfarm nonresidential properties;RIBI;1e2
+20251231;276579;RIADC898;3074;20260130;Loans secured by other nonfarm nonresidential properties;RIBI;1e2
+20251231;276579;RIADF185;0;20260130;Leases to individuals for household, family, and other personal expenditures (included in Schedule RI-B, part I, item 8, above);RIBI;M2d
+20251231;276579;RIADF187;0;20260130;Leases to individuals for household, family, and other personal expenditures (included in Schedule RI-B, part I, item 8, above);RIBI;M2d
+20251231;276579;RIADF551;4518;20260130;Net gains (losses) on assets;RI;M13a
+20251231;276579;RIADF552;-788;20260130;Estimated net gains (losses) on loans attributable to changes in instrument-specific credit risk;RI;M13a1
+20251231;276579;RIADF553;0;20260130;Net gains (losses) on liabilities;RI;M13b
+20251231;276579;RIADF554;0;20260130;Estimated net gains (losses) on liabilities attributable to changes in instrument-specific credit risk;RI;M13b1
+20251231;276579;RIADF555;105996;20260130;Bank card and credit card interchange fees;RIE;1f
+20251231;276579;RIADF557;48176;20260130;Consulting and advisory expenses;RIE;2i
+20251231;276579;RIADFT28;0;20260130;Discontinued operations, net of applicable income taxes (Describe on Schedule RI-E - Explanations);RI;11
+20251231;276579;RIADFT29;0;20260130;Amount of component;RIE;3a2
+20251231;276579;RIADFT30;0;20260130;Applicable income tax effect;RIE;3a3
+20251231;276579;RIADFT31;0;20260130;Amount of component;RIE;3b2
+20251231;276579;RIADFT32;0;20260130;Applicable income tax effect;RIE;3b3
+20251231;276579;RIADG103;0;20260130;LESS: Net income (loss) attributable to noncontrolling (minority) interests (if net income, report as a positive value: if net loss, report as a negative value);RI;13
+20251231;276579;RIADG104;898702;20260130;Net income (loss) attributable to bank and noncontrolling (minority) interests (sum of items 10 and 11);RI;12
+20251231;276579;RIADH032;19264;20260130;Consumer overdraft-related service charges levied on those transaction account and nontransaction savings account deposit products intended primarily for individuals for personal, household, or family use;RI;M15a
+20251231;276579;RIADH033;14238;20260130;Consumer account periodic maintenance charges levied on those transaction account and nontransaction savings account deposit products intended primarily for individuals for personal, household, or family use;RI;M15b
+20251231;276579;RIADH034;4162;20260130;Consumer customer automated teller machine (ATM) fees levied on those transaction account and nontransaction savings account deposit products intended primarily for individuals for personal, household, or family use;RI;M15c
+20251231;276579;RIADH035;173433;20260130;All other service charges on deposit accounts;RI;M15d
+20251231;276579;RIADHK03;308833;20260130;Time deposits of $250,000 or less;RI;2a2b
+20251231;276579;RIADHK04;99457;20260130;Time deposits of more than $250,000;RI;2a2c
+20251231;276579;RIADHT69;1174448;20260130;Income (loss) before change in net unrealized holding gains (losses) on equity securities not held for trading, applicable income taxes, and discontinued operations (item 3 plus or minus items 4, 5.m, 6.a, 6.b, and 7.e);RI;8a
+20251231;276579;RIADHT70;0;20260130;Change in net unrealized holding gains (losses) on equity securities not held for trading;RI;8b
+20251231;276579;RIADHT85;1677;20260130;Noninterest income for the quarter from the sale, securitization, and servicing of 1-4 family residential mortgage loans (included in Schedule RI, items 5.c, 5.f, 5.g, and 5.i);RCP;5
+20251231;276579;RIADJ315;25604;20260130;Investment management and investment advisory agency accounts;RCT;17
+20251231;276579;RIADJ316;538;20260130;Foundation and endowment trust and agency accounts;RCT;18
+20251231;276579;RIADJH88;102;20260130;Balance most recently reported for the December 31, 2024, Reports of Condition and Income (i.e., after adjustments from amended Reports of Income);RIBII;1
+20251231;276579;RIADJH89;0;20260130;Recoveries (column A must equal Part I, item 9, column B, above);RIBII;2
+20251231;276579;RIADJH90;-10;20260130;Provisions for credit losses;RIBII;5
+20251231;276579;RIADJH91;0;20260130;Adjustments (see instructions for this schedule);RIBII;6
+20251231;276579;RIADJH92;0;20260130;LESS:  Charge-offs (column A must equal Part I, item 9, column A, above less Schedule RI-B, Part II, item 4, column A);RIBII;3
+20251231;276579;RIADJH93;92;20260130;Balance end of current period (sum of items 1, 2, 5, and 6, less items 3 and 4) (column A must equal Schedule RC, item 4.c);RIBII;7
+20251231;276579;RIADJH94;0;20260130;Balance most recently reported for the December 31, 2024, Reports of Condition and Income (i.e., after adjustments from amended Reports of Income);RIBII;1
+20251231;276579;RIADJH95;0;20260130;Recoveries (column A must equal Part I, item 9, column B, above);RIBII;2
+20251231;276579;RIADJH96;0;20260130;Provisions for credit losses;RIBII;5
+20251231;276579;RIADJH97;0;20260130;Adjustments (see instructions for this schedule);RIBII;6
+20251231;276579;RIADJH98;0;20260130;LESS:  Charge-offs (column A must equal Part I, item 9, column A, above less Schedule RI-B, Part II, item 4, column A);RIBII;3
+20251231;276579;RIADJH99;0;20260130;Balance end of current period (sum of items 1, 2, 5, and 6, less items 3 and 4) (column A must equal Schedule RC, item 4.c);RIBII;7
+20251231;276579;RIADJJ00;0;20260130;LESS:  Write-downs arising from transfers of financial assets;RIBII;4
+20251231;276579;RIADJJ01;0;20260130;LESS:  Write-downs arising from transfers of financial assets;RIBII;4
+20251231;276579;RIADJJ02;0;20260130;Provisions for credit losses on other financial assets measured at amortized cost (not included in item 5, above);RIBII;M5
+20251231;276579;RIADJJ27;0;20260130;Initial allowances for credit losses recognized upon the acquisition of purchased credit-deteriorated assets;RIE;6a
+20251231;276579;RIADJJ33;71796;20260130;Provisions for credit losses;RI;4
+20251231;276579;RIADK129;398;20260130;Automobile loans;RIBI;5b
+20251231;276579;RIADK133;192;20260130;Automobile loans;RIBI;5b
+20251231;276579;RIADK205;3185;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RIBI;5c
+20251231;276579;RIADK206;766;20260130;Other (includes revolving credit plans other than credit cards and other consumer loans);RIBI;5c
+20251231;276579;RIADMG93;704;20260130;Provisions for credit losses on off-balance-sheet credit exposures;RIBII;M7
+20251231;276579;RIADMG94;112;20260130;Estimated amount of expected recoveries of amounts previously written off included within the allowance for credit losses on loans and leases held for investment (included in item 7, column A, "Balance end of current period," above);RIBII;M8
+20251231;276579;RSSD9017;Zions Bancorporation, National Association;20260130;Legal title of bank;ENT;3
+20251231;276579;RSSD9050;2270;20260130;FDIC certificate number;ENT;2
+20251231;276579;RSSD9130;Salt Lake City;20260130;City;ENT;4
+20251231;276579;RSSD9200;UT;20260130;State abbreviation;ENT;5
+20251231;276579;RSSD9220;84133;20260130;Zip code;ENT;6
+20251231;276579;TE01N528;www.amegybank.com;20260130;URL 1;RCM;8b1
+20251231;276579;TE01N529;Amegy Bank of Texas;20260130;Trade name 1;RCM;8c1
+20251231;276579;TE02N528;www.calbanktrust.com;20260130;URL 2;RCM;8b2
+20251231;276579;TE02N529;California Bank & Trust;20260130;Trade name 2;RCM;8c2
+20251231;276579;TE03N528;www.nbarizona.com;20260130;URL 3;RCM;8b3
+20251231;276579;TE03N529;National Bank of Arizona;20260130;Trade name 3;RCM;8c3
+20251231;276579;TE04N528;www.vectrabank.com;20260130;URL 4;RCM;8b4
+20251231;276579;TE04N529;Nevada State Bank;20260130;Trade name 4;RCM;8c4
+20251231;276579;TE05N528;www.nsbank.com;20260130;URL 5;RCM;8b5
+20251231;276579;TE05N529;The Commerce Bank of Washington;20260130;Trade name 5;RCM;8c5
+20251231;276579;TE06N528;www.tcboregon.com;20260130;URL 6;RCM;8b6
+20251231;276579;TE06N529;Vectra Bank of Colorado;20260130;Trade name 6;RCM;8c6
+20251231;276579;TE07N528;www.zionsbank.com;20260130;URL 7;RCM;8b7
+20251231;276579;TE08N528;www.tcbwa.com;20260130;URL 8;RCM;8b8
+20251231;276579;TE09N528;www.zifi.com;20260130;URL 9;RCM;8b9
+20251231;276579;TEXT3552;LIH Partnerships Unpaid Commitments;20260130;Describe component;RCG;4f1
+20251231;276579;TEXT4086;;20260130;E-mail Address;CI;1b3
+20251231;276579;TEXT4087;www.zionsbancorporation.com;20260130;Uniform Resource Locator (URL) of the reporting institution's primary Internet Web site (home page), if any (Example: www.examplebank.com):;RCM;8a
+20251231;276579;TEXT4461;Loan fees;20260130;Describe component;RIE;1h1
+20251231;276579;TEXT4462;Foreign exchange fees;20260130;Describe component;RIE;1i1
+20251231;276579;TEXT4463;Swap rate management fees;20260130;Describe component;RIE;1j1
+20251231;276579;TEXT4464;Software expenses;20260130;Describe component;RIE;2n1
+20251231;276579;TEXT8902;;20260130;Telephone;CI;1b4
+20251231;276579;TEXT9116;;20260130;FAX;CI;1b5
+20251231;276579;TEXTB926;;20260130;E-mail Address;CI;2b
+20251231;276579;TEXTB962;;20260130;Name and Title;CI;2a
+20251231;276579;TEXTB963;;20260130;Telephone;CI;2c
+20251231;276579;TEXTB964;;20260130;FAX;CI;2d
+20251231;276579;TEXTC366;;20260130;Name;CI;3a1
+20251231;276579;TEXTC367;;20260130;Title;CI;3a2
+20251231;276579;TEXTC368;;20260130;E-mail Address;CI;3a3
+20251231;276579;TEXTC369;;20260130;Telephone;CI;3a4
+20251231;276579;TEXTC370;;20260130;FAX;CI;3a5
+20251231;276579;TEXTC371;;20260130;Name;CI;3b1
+20251231;276579;TEXTC372;;20260130;Title;CI;3b2
+20251231;276579;TEXTC373;;20260130;E-mail Address;CI;3b3
+20251231;276579;TEXTC374;;20260130;Telephone;CI;3b4
+20251231;276579;TEXTC375;;20260130;FAX;CI;3b5
+20251231;276579;TEXTC437;;20260130;Name;CI;4a1
+20251231;276579;TEXTC438;;20260130;Title;CI;4a2
+20251231;276579;TEXTC439;;20260130;E-mail Address;CI;4a3
+20251231;276579;TEXTC440;;20260130;Telephone;CI;4a4
+20251231;276579;TEXTC442;;20260130;Name;CI;4b1
+20251231;276579;TEXTC443;;20260130;Title;CI;4b2
+20251231;276579;TEXTC444;;20260130;E-mail Address;CI;4b3
+20251231;276579;TEXTC445;;20260130;Telephone;CI;4b4
+20251231;276579;TEXTC490;;20260130;Name;CI;1a1
+20251231;276579;TEXTC491;;20260130;Title;CI;1a2
+20251231;276579;TEXTC492;;20260130;E-mail Address;CI;1a3
+20251231;276579;TEXTC493;;20260130;Telephone;CI;1a4
+20251231;276579;TEXTC494;;20260130;FAX;CI;1a5
+20251231;276579;TEXTC495;;20260130;Name;CI;1b1
+20251231;276579;TEXTC496;;20260130;Title;CI;1b2
+20251231;276579;TEXTC870;;20260130;Name;CI;4c1
+20251231;276579;TEXTC871;;20260130;Title;CI;4c2
+20251231;276579;TEXTC872;;20260130;E-mail Address;CI;4c3
+20251231;276579;TEXTC873;;20260130;Telephone;CI;4c4
+20251231;276579;TEXTFT42;;20260130;Name;CI;5a1
+20251231;276579;TEXTFT43;;20260130;Telephone;CI;5a3
+20251231;276579;TEXTFT44;;20260130;E-mail Address;CI;5a2
+20251231;276579;TEXTFT45;;20260130;FAX;CI;5a4
+20251231;276579;TEXTG546;Bank owned life insurance;20260130;Describe component;RCQ;M1c1
+20251231;276579;TEXTG571;Securities sold short;20260130;Describe component;RCQ;M2c1
