@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 
 zions = pd.read_csv("call_reports/zions_dec25callreport.SDF", sep=";", dtype=str)
 yields = pd.read_csv("yieldcurve06-25.csv", index_col="observation_date")
@@ -128,3 +129,20 @@ print(short_term_assets, short_term_funding)
 # starting to get zero coupon rates
 par_curve = yields.loc["2025-12-31"].rename(MATURITIES).sort_index() / 100  # percent to decimal
 print(par_curve)
+
+# Par yields at every half year, filling gaps with straight lines
+times = np.arange(0.5, 30.5, 0.5)
+par_yields = np.interp(times, par_curve.index, par_curve.values)
+
+# Bootstrapping. solve for one discount factor at a time, shortest first
+discount_factors = []
+for par_yield in par_yields:
+    coupon = par_yield / 2
+    discount_factor = (1 - coupon * sum(discount_factors)) / (1 + coupon)
+    discount_factors.append(discount_factor)
+
+# Turn discount factors into yearly zero-coupon rates
+discount_factors = np.array(discount_factors)
+zero_rates = 2 * (discount_factors ** (-1 / (2 * times)) - 1)
+zero_curve = pd.Series(zero_rates, index=times)
+print(zero_curve.loc[[0.5, 1, 2, 5, 10, 20, 30]])
