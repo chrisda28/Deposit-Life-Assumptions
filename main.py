@@ -1,7 +1,12 @@
 import pandas as pd
 
 zions = pd.read_csv("call_reports/zions_dec25callreport.SDF", sep=";", dtype=str)
+yields = pd.read_csv("yieldcurve06-25.csv", index_col="observation_date")
 
+MATURITIES = { # doing yield labels by year
+    "DGS1MO": 1/12, "DGS3MO": 0.25, "DGS6MO": 0.5, "DGS1": 1, "DGS2": 2, "DGS3": 3,
+    "DGS5": 5, "DGS7": 7, "DGS10": 10, "DGS20": 20, "DGS30": 30,
+}
 ASSET_CODE = "RCON2170"
 LIAB_CODE = "RCON2948"
 EQUITY_CODE = "RCONG105"
@@ -119,3 +124,7 @@ short_term_funding = (get_amount(zions, "RCONB993")    # federal funds purchased
                       + get_amount(zions, "RCONB995")) # securities sold under repurchase agreements
 
 print(short_term_assets, short_term_funding)
+
+# starting to get zero coupon rates
+par_curve = yields.loc["2025-12-31"].rename(MATURITIES).sort_index() / 100  # percent to decimal
+print(par_curve)
