@@ -145,4 +145,5 @@ for par_yield in par_yields:
 discount_factors = np.array(discount_factors)
 zero_rates = 2 * (discount_factors ** (-1 / (2 * times)) - 1)
 zero_curve = pd.Series(zero_rates, index=times)
+zero_curve = pd.concat([par_curve.loc[:0.25], zero_curve])  # bills pay no coupons, so their yields are already zero rates
 print(zero_curve.loc[[0.5, 1, 2, 5, 10, 20, 30]])
